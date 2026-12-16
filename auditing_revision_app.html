@@ -1030,6 +1030,10 @@ const CARDS = [
     title: "Auditing \"Around\" vs. \"Through\" the Computer",
     memoryHook: "<strong>Vending Machine:</strong> Around = coins in &amp; snacks out (<strong>Black-Box</strong>) &bull; Through = open machine &amp; test software via CAAT (<strong>White-Box</strong>). <em>Golden Rule: Computers do NOT change audit objective/scope!</em>",
     bodyHtml: `
+      <ul>
+        <li><strong>Auditing "Around" the Computer:</strong> Auditor treats the computer as a black box—verifies manual inputs and computer-printed outputs without testing the software or IT controls.</li>
+        <li><strong>Auditing "Through" the Computer:</strong> Auditor tests the software logic and EDP internal controls directly using <strong>CAAT</strong> (Test Data, Audit Software).</li>
+      </ul>
       <table>
         <thead><tr><th>Basis</th><th>Around the Computer</th><th>Through the Computer</th></tr></thead>
         <tbody>
@@ -1113,6 +1117,8 @@ const CARDS = [
     title: "Characteristics of a Sound System of Internal Check (6)",
     memoryHook: "<strong>Bank counter / McDonald's assembly line</strong> — <strong>\"Split &rarr; Rotate &rarr; Leave &rarr; Clear Rules &rarr; Machines &rarr; Separate Custody\"</strong>.",
     bodyHtml: `
+      <ul><li><strong>Meaning (Spicer &amp; Pegler):</strong> Arrangement of staff duties so no single person handles a transaction from start to finish, and one employee's work is <strong>automatically checked</strong> by another.</li></ul>
+      <div class="sub-h">6 Characteristics of a Sound System:</div>
       <ol>
         <li><strong>Proper Division of Work:</strong> No single person handles a transaction end-to-end (automatic checking).</li>
         <li><strong>Job Rotation:</strong> Periodically rotate staff across desks.</li>
@@ -1249,6 +1255,7 @@ const CARDS = [
     memoryHook: "<strong>Field diary / pocket register</strong> kept by <strong>audit assistants</strong> for daily queries &amp; mistakes.",
     bodyHtml: `
       <ul>
+        <li><strong>Meaning:</strong> A written field diary / register maintained by <strong>audit assistants</strong> during the audit to record daily queries, missing vouchers, errors spotted, and client replies.</li>
         <li><strong>5 Contents:</strong> List of Books of Accounts &bull; Names &amp; Duties of Officers &bull; Errors, Missing Vouchers &amp; Queries/Replies &bull; Points for Final Audit Report &bull; Commencement &amp; Completion Dates.</li>
         <li><strong>Pros:</strong> Continuity if staff changes; Court evidence. <strong>Con:</strong> May create fault-finding attitude / friction with client staff.</li>
       </ul>`,
@@ -1284,6 +1291,10 @@ const CARDS = [
     title: "Compliance Procedures vs. Substantive Procedures",
     memoryHook: "<strong>Restaurant Kitchen:</strong> Compliance = checking if safety <strong>RULES (Controls)</strong> are followed &bull; Substantive = tasting the food / checking <strong>RUPEE NUMBERS</strong>!",
     bodyHtml: `
+      <ul>
+        <li><strong>Compliance Procedures (Tests of Controls):</strong> Tests to verify whether the client's <strong>Internal Control System</strong> (authorisations, segregation of duties) operated effectively throughout the year.</li>
+        <li><strong>Substantive Procedures:</strong> Direct tests of <strong>transactions and account balances</strong> (vouching, physical verification, confirmations) to detect material misstatements.</li>
+      </ul>
       <table>
         <thead><tr><th>Basis</th><th>Compliance Procedures</th><th>Substantive Procedures</th></tr></thead>
         <tbody>
@@ -1322,7 +1333,8 @@ const CARDS = [
     memoryHook: "<strong>Original bill</strong> vs. <strong>Backup/Supporting copy</strong>.",
     bodyHtml: `
       <ul>
-        <li><strong>Primary Voucher:</strong> Original written documentary evidence (original invoice, cash receipt, bank pay-in slip).</li>
+        <li><strong>What is a Voucher?</strong> Any documentary evidence (written or electronic)—such as an invoice, cash receipt, bank slip, or resolution—that proves the genuineness, authorisation, and accuracy of an accounting entry.</li>
+        <li><strong>Primary Voucher:</strong> Original written documentary evidence (original purchase invoice, cash receipt, bank pay-in slip).</li>
         <li><strong>Collateral / Secondary Voucher:</strong> Supporting backup proof when original isn't available (carbon copy, board resolution, delivery challan).</li>
       </ul>`,
     pyq: "Supports B.Com (Prog) Jan 2025 Q3 OR(a) [9m] & Teacher's Ch 6&7 Qs."
@@ -1373,6 +1385,8 @@ const CARDS = [
     title: "Verification of Assets — 6 Objectives (E-O-P-C-V-D)",
     memoryHook: "<strong>E-O-P-C-V-D: Exist &rarr; Own &rarr; Possess &rarr; Charge &rarr; Value &rarr; Disclose</strong>. <em>(Asset trap: companies overstate assets!)</em>",
     bodyHtml: `
+      <ul><li><strong>Meaning:</strong> Verification is the process of substantiating the existence, ownership, possession, valuation, and freedom from undisclosed charges of Balance Sheet assets on March 31.</li></ul>
+      <div class="sub-h">6 Objectives of Verifying Assets (E-O-P-C-V-D):</div>
       <ol>
         <li><strong>Existence</strong> (physically exists on March 31)</li>
         <li><strong>Ownership &amp; Title</strong> (title deeds, RC book)</li>
@@ -1433,8 +1447,13 @@ const CARDS = [
         <li><strong>Ownership &amp; Third-Party Stock</strong> (include ours elsewhere; exclude others' here)</li>
         <li><strong>Valuation Rule (AS-2 / Ind AS-2):</strong> <strong>Lower of Cost or Net Realisable Value (NRV)</strong>, consistently applied</li>
         <li><strong>Damaged / Obsolete / Slow-Moving Stock:</strong> Written down properly</li>
-        <li><strong>Year-End Cut-Off &amp; Signed Stock Certificate</strong> (<em>Kingston Cotton Mills</em>)</li>
-      </ol>`,
+        <li><strong>Year-End Cut-Off &amp; Signed Stock Certificate</strong></li>
+      </ol>
+      <div class="sub-h">Legal Judgements:</div>
+      <ul>
+        <li><strong><em>Kingston Cotton Mills (1896):</em></strong> Auditor is not bound to take stock personally; may rely on a trusted officer's signed stock certificate when there are no red flags.</li>
+        <li><strong><em>Westminster Road Construction Co. (1932):</em></strong> If obvious overvaluation/red flags exist in records, blindly accepting management's certificate makes the auditor <strong>negligent</strong>.</li>
+      </ul>`,
     pyq: "B.Com (Hons) Q3 OR(b) [6m]."
   },
   {
@@ -1724,9 +1743,10 @@ const CARDS = [
     title: "The Fraud Triangle (P-O-R)",
     memoryHook: "<strong>P-O-R: Pressure &bull; Opportunity &bull; Rationalisation</strong>. <em>Management can directly shut down <strong>Opportunity</strong> via strong internal controls!</em>",
     bodyHtml: `
+      <ul><li><strong>Use by Forensic Auditors:</strong> Forensic auditors apply <strong>Donald Cressey's Fraud Triangle</strong> to diagnose <em>why</em> fraud happened, locate weak internal controls (Opportunity), and design targeted fraud tests—fraud typically requires all 3 corners together.</li></ul>
       <ol>
         <li><strong>Pressure (Motivation/Incentive):</strong> Debt, greed, or unrealistic profit targets pushing someone to cheat.</li>
-        <li><strong>Opportunity:</strong> Weak internal controls or zero supervision leaving an open door to steal &amp; hide it.</li>
+        <li><strong>Opportunity:</strong> Weak internal controls or zero supervision leaving an open door to steal &amp; hide it. <em>(Only corner management can directly shut!)</em></li>
         <li><strong>Rationalisation (Justification):</strong> Mental excuse ("I'm underpaid, I deserve this" / "I'll pay it back").</li>
       </ol>`,
     pyq: "B.Com (Prog) Jan 2025 Q5 OR(a) & Hons Q5 OR(a) [3m]."
