@@ -869,9 +869,15 @@ const CARDS = [
     id: "u1_1_err_fraud", unit: 1, subunit: "1.1", priority: "exact",
     examTag: "Hons PYQ • 9 Marks",
     examQ: "\"The objective of financial audit with regard to detection and prevention of fraud and error has evolved over time.\" Distinguish between errors and frauds and classify their types.",
-    title: "Types of Errors (5) & Types of Frauds (3) + Distinction",
-    memoryHook: "Divider = <strong>INTENT</strong>. Errors are unintentional (5); Frauds are intentional (3).",
+    title: "Evolution of Fraud/Error Objective + Types & Distinction",
+    memoryHook: "<strong>3-Era Evolution:</strong> 100% Fraud-Hunter &rarr; Watchdog (<em>Kingston Cotton Mills</em>) &rarr; Alert Skeptic + Mandatory Reporting (<em>Sec 143(12)</em>). Divider = <strong>INTENT</strong>.",
     bodyHtml: `
+      <div class="sub-h">How the Objective Evolved Over Time (3 Eras):</div>
+      <ol>
+        <li><strong>Old Days (Pre-1900s):</strong> Small businesses &rarr; 100% checking &rarr; catching fraud/errors was the <strong>primary</strong> job.</li>
+        <li><strong>Corporate Era (1900s):</strong> Huge volume &rarr; sampling + internal controls &rarr; <strong>True &amp; Fair View</strong> became primary; fraud/error became <strong>secondary</strong> (<em>Kingston Cotton Mills</em>: Watchdog, not bloodhound).</li>
+        <li><strong>Modern Era (Companies Act, 2013 &amp; SA 240):</strong> Post-scams (Satyam/Enron) &rarr; heightened <strong>Professional Skepticism</strong> + mandatory fraud reporting under <strong>Sec 143(12)</strong> (&ge;&#8377;1 Cr &rarr; CG; &lt;&#8377;1 Cr &rarr; Board/AC).</li>
+      </ol>
       <ul>
         <li><strong>5 Errors (Unintentional):</strong> <strong>Omission</strong> &bull; <strong>Commission</strong> &bull; <strong>Principle</strong> &bull; <strong>Compensating</strong> &bull; <strong>Duplicating</strong></li>
         <li><strong>3 Frauds (Intentional):</strong> <strong>Misappropriation of Cash</strong> &bull; <strong>Misappropriation of Goods</strong> &bull; <strong>Manipulation / Window Dressing</strong></li>
@@ -1068,9 +1074,11 @@ const CARDS = [
     id: "u2_1_limits", unit: 2, subunit: "2.1", priority: "tricky",
     examTag: "B.Com (Hons) PYQ • Q2 OR(b) • 9 Marks",
     examQ: "\"Define the term 'internal control system' in the context of SA 315. Highlight the inherent limitations of internal control systems.\"",
-    title: "Inherent Limitations of Internal Control (5)",
-    memoryHook: "5 cracks in ANY security system — don't forget DU's favorite buzzwords: <strong>Human Error</strong>, <strong>Management Override</strong>, and <strong>Non-Routine Transactions</strong>!",
+    title: "Internal Control Definition (SA 315) & 5 Inherent Limitations",
+    memoryHook: "<strong>SA 315:</strong> Process designed by management for reasonable assurance on <em>reliable reporting, operational efficiency &amp; legal compliance</em>. 5 cracks — watch <strong>Human Error, Management Override &amp; Non-Routine Transactions</strong>!",
     bodyHtml: `
+      <ul><li><strong>SA 315 Definition:</strong> Process designed, implemented &amp; maintained by management/TCWG to provide reasonable assurance regarding reliable financial reporting, effectiveness/efficiency of operations, and compliance with laws.</li></ul>
+      <div class="sub-h">5 Inherent Limitations:</div>
       <ol>
         <li><strong>Cost vs. Benefit Constraint</strong> (won't spend ₹10L on locks for ₹1L of goods)</li>
         <li><strong>Human Error / Carelessness</strong></li>
@@ -1175,6 +1183,7 @@ const CARDS = [
     title: "Internal Audit vs. Statutory Audit (+ 3-Way Russian Doll)",
     memoryHook: "<strong>Russian Doll:</strong> Internal Control (umbrella) &sup; Internal Check (daily auto-check) + Internal Audit (dedicated internal reviewer).",
     bodyHtml: `
+      <ul><li><strong>Can Statutory Auditor be Internal Auditor?</strong> <strong>NO!</strong> Strictly barred under <strong>Sec 144</strong> (and Sec 141(3)(i)) because it destroys independence (cannot audit one's own work).</li></ul>
       <table>
         <thead><tr><th>Basis</th><th>Internal Audit</th><th>Statutory Audit</th></tr></thead>
         <tbody>
@@ -1650,9 +1659,10 @@ const CARDS = [
     bodyHtml: `
       <ul>
         <li><strong>Unmodified / Unqualified ("Clean"):</strong> True &amp; Fair View.</li>
-        <li><strong>Qualified ("Except for..."):</strong> Isolated issue — <strong>Material, NOT Pervasive</strong> (wrong numbers OR locked door).</li>
-        <li><strong>Adverse ("NOT True &amp; Fair"):</strong> Wrong everywhere — <strong>Material AND Pervasive</strong> misstatement.</li>
-        <li><strong>Disclaimer of Opinion ("No Opinion"):</strong> Locked out / unable to get evidence — <strong>Material AND Pervasive</strong> scope limitation.</li>
+        <li><strong>Qualified ("Except for..."):</strong> Isolated issue — <strong>Material, NOT Pervasive</strong> (e.g., <em>wrong depreciation rate on fixed assets not affecting overall position</em>).</li>
+        <li><strong>Adverse ("NOT True &amp; Fair"):</strong> Wrong everywhere — <strong>Material AND Pervasive</strong> misstatement (e.g., <em>large irrecoverable receivables pervasively misstating financials</em>).</li>
+        <li><strong>Disclaimer of Opinion ("No Opinion"):</strong> Locked out / unable to get evidence — <strong>Material AND Pervasive</strong> scope limitation (e.g., <em>management refuses access to inventory records</em>).</li>
+        <li><strong>Qualified vs. Disclaimer:</strong> In <strong>Qualified</strong>, auditor <em>still expresses an opinion</em> ("except for X", not pervasive). In <strong>Disclaimer</strong>, auditor expresses <em>NO opinion at all</em> (pervasive lack of evidence).</li>
       </ul>`,
     pyq: "B.Com (Hons) Q5(a) [3+6 = 9m]."
   },
