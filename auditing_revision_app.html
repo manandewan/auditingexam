@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DU B.Com Auditing — Smart Revision &amp; Flashcards</title>
+<title>DU B.Com Auditing — Exam Drill &amp; Anki Revision</title>
 <style>
   :root {
     --bg: #F8FAFC;
@@ -38,7 +38,6 @@
     --bad-soft: #FEE2E2;
     --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
     --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.09);
-    --radius: 14px;
   }
 
   [data-theme="dark"] {
@@ -102,27 +101,10 @@
     gap: 16px;
     flex-wrap: wrap;
   }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .brand-title {
-    font-size: 1.05rem;
-    font-weight: 800;
-    color: var(--text);
-    letter-spacing: -0.2px;
-  }
-  .brand-sub {
-    font-size: 0.78rem;
-    color: var(--text-muted);
-  }
-  .topbar-right {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-title { font-size: 1.05rem; font-weight: 800; color: var(--text); letter-spacing: -0.2px; }
+  .brand-sub { font-size: 0.78rem; color: var(--text-muted); }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 
   .mode-switch {
     display: inline-flex;
@@ -187,46 +169,14 @@
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 12px 14px;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
   }
-  .overall-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    margin-bottom: 6px;
-  }
-  .overall-label {
-    font-size: 0.78rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.6px;
-    color: var(--text-muted);
-  }
-  .overall-pct {
-    font-size: 1.05rem;
-    font-weight: 800;
-    color: var(--text);
-  }
-  .bar-track {
-    width: 100%;
-    height: 7px;
-    background: var(--border);
-    border-radius: 999px;
-    overflow: hidden;
-  }
-  .bar-fill {
-    height: 100%;
-    background: var(--ok);
-    border-radius: 999px;
-    transition: width 0.3s ease;
-  }
-  .overall-stats {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 8px;
-    font-size: 0.75rem;
-    color: var(--text-muted);
-  }
+  .overall-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+  .overall-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: var(--text-muted); }
+  .overall-pct { font-size: 1.05rem; font-weight: 800; color: var(--text); }
+  .bar-track { width: 100%; height: 7px; background: var(--border); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--ok); border-radius: 999px; transition: width 0.3s ease; }
+  .overall-stats { display: flex; justify-content: space-between; margin-top: 8px; font-size: 0.75rem; color: var(--text-muted); }
 
   .legend-mini {
     font-size: 0.75rem;
@@ -235,7 +185,7 @@
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 9px 11px;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
     line-height: 1.5;
   }
   .legend-mini div { margin-bottom: 2px; }
@@ -259,11 +209,7 @@
     transition: all 0.15s;
   }
   .nav-all-btn:hover { background: var(--surface-subtle); }
-  .nav-all-btn.active {
-    background: var(--accent-soft);
-    border-color: var(--accent);
-    color: var(--accent);
-  }
+  .nav-all-btn.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
 
   .unit-group { margin-bottom: 12px; }
   .unit-btn {
@@ -280,27 +226,10 @@
     transition: all 0.15s;
   }
   .unit-btn:hover { background: var(--surface-subtle); }
-  .unit-btn.active {
-    background: var(--accent-soft);
-    border-color: var(--accent);
-  }
-  .unit-btn-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 6px;
-  }
-  .unit-name {
-    font-size: 0.86rem;
-    font-weight: 700;
-    color: var(--text);
-  }
-  .unit-count {
-    font-size: 0.74rem;
-    font-weight: 700;
-    color: var(--text-muted);
-    white-space: nowrap;
-  }
+  .unit-btn.active { background: var(--accent-soft); border-color: var(--accent); }
+  .unit-btn-row { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  .unit-name { font-size: 0.86rem; font-weight: 700; color: var(--text); }
+  .unit-count { font-size: 0.74rem; font-weight: 700; color: var(--text-muted); white-space: nowrap; }
   .subunit-list {
     margin-left: 10px;
     padding-left: 10px;
@@ -326,18 +255,8 @@
     gap: 6px;
   }
   .subunit-btn:hover { background: var(--surface-subtle); color: var(--text); }
-  .subunit-btn.active {
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-weight: 700;
-  }
-  .dot-status {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    flex-shrink: 0;
-    background: var(--border-strong);
-  }
+  .subunit-btn.active { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+  .dot-status { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; background: var(--border-strong); }
   .dot-status.done { background: var(--ok); }
   .dot-status.partial { background: var(--warn); }
 
@@ -348,34 +267,17 @@
     width: 100%;
     margin: 0 auto;
   }
-
   .scope-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
     gap: 16px;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
     flex-wrap: wrap;
   }
-  .scope-kicker {
-    font-size: 0.76rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-    color: var(--accent);
-    margin-bottom: 3px;
-  }
-  .scope-title {
-    font-size: 1.45rem;
-    font-weight: 800;
-    color: var(--text);
-    letter-spacing: -0.3px;
-  }
-  .scope-meta {
-    font-size: 0.84rem;
-    color: var(--text-muted);
-    margin-top: 3px;
-  }
+  .scope-kicker { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); margin-bottom: 3px; }
+  .scope-title { font-size: 1.42rem; font-weight: 800; color: var(--text); letter-spacing: -0.3px; }
+  .scope-meta { font-size: 0.84rem; color: var(--text-muted); margin-top: 3px; }
 
   /* Flashcard Stage */
   .deck-bar {
@@ -386,16 +288,8 @@
     margin-bottom: 14px;
     flex-wrap: wrap;
   }
-  .deck-progress-text {
-    font-size: 0.84rem;
-    font-weight: 600;
-    color: var(--text-muted);
-  }
-  .deck-controls {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
+  .deck-progress-text { font-size: 0.84rem; font-weight: 600; color: var(--text-muted); }
+  .deck-controls { display: flex; align-items: center; gap: 8px; }
   .toggle-pill {
     display: inline-flex;
     align-items: center;
@@ -422,7 +316,6 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    transition: border-color 0.2s;
   }
 
   .card-top-meta {
@@ -431,21 +324,10 @@
     align-items: center;
     gap: 10px;
     flex-wrap: wrap;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
   }
-  .card-crumb {
-    font-size: 0.78rem;
-    font-weight: 700;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-  }
-  .badge-row {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    flex-wrap: wrap;
-  }
+  .card-crumb { font-size: 0.78rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+  .badge-row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
 
   .p-badge {
     font-size: 0.76rem;
@@ -477,22 +359,71 @@
     border: 1px solid var(--exact-border);
   }
 
-  .front-center {
-    padding: 24px 6px 28px;
-    text-align: center;
+  /* Exam Question Front */
+  .front-center { padding: 14px 4px 20px; text-align: center; }
+  .exam-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--text-muted);
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 14px;
   }
-  .front-title {
-    font-size: 1.55rem;
+  .front-question {
+    font-size: 1.32rem;
     font-weight: 800;
     color: var(--text);
-    margin-bottom: 12px;
-    line-height: 1.3;
+    line-height: 1.42;
+    max-width: 660px;
+    margin: 0 auto 14px;
   }
-  .front-prompt {
-    font-size: 1rem;
+  .front-sub {
+    font-size: 0.86rem;
     color: var(--text-muted);
-    max-width: 580px;
-    margin: 0 auto 20px;
+    margin-bottom: 16px;
+  }
+
+  /* Hint Box & Button */
+  .hint-wrap {
+    margin: 0 auto 16px;
+    max-width: 600px;
+  }
+  .hint-btn {
+    border: 1px dashed var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 7px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    min-height: 36px;
+    transition: opacity 0.15s;
+  }
+  .hint-btn:hover { opacity: 0.9; }
+  .hint-box {
+    margin-top: 10px;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    padding: 10px 14px;
+    text-align: left;
+    font-size: 0.88rem;
+    color: var(--text);
+    animation: fadeIn 0.15s ease;
+  }
+  .hint-box .hint-kicker {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--accent);
+    margin-bottom: 2px;
   }
 
   .scratchpad {
@@ -500,7 +431,7 @@
     max-width: 620px;
     margin: 0 auto 14px;
     display: block;
-    min-height: 92px;
+    min-height: 86px;
     padding: 12px 14px;
     font-family: inherit;
     font-size: 0.92rem;
@@ -512,11 +443,7 @@
   }
   .scratchpad:focus { outline: none; border-color: var(--accent); }
 
-  .flip-cta {
-    display: flex;
-    justify-content: center;
-    padding-top: 8px;
-  }
+  .flip-cta { display: flex; justify-content: center; padding-top: 6px; }
   .primary-btn {
     border: none;
     background: var(--accent);
@@ -533,19 +460,18 @@
   .primary-btn:active { transform: scale(0.98); }
 
   /* Back of Card */
-  .back-content {
-    animation: fadeIn 0.18s ease;
-  }
+  .back-content { animation: fadeIn 0.18s ease; }
   @keyframes fadeIn {
     from { opacity: 0; transform: translateY(4px); }
     to { opacity: 1; transform: translateY(0); }
   }
-  .back-title {
-    font-size: 1.25rem;
-    font-weight: 800;
-    color: var(--text);
-    margin-bottom: 10px;
+  .back-exam-q {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-bottom: 6px;
   }
+  .back-title { font-size: 1.22rem; font-weight: 800; color: var(--text); margin-bottom: 10px; }
   .hook-box {
     background: var(--hook-bg);
     border-left: 4px solid var(--hook-border);
@@ -555,25 +481,11 @@
     font-size: 0.92rem;
     color: var(--hook-text);
   }
-  .card-body ul, .card-body ol {
-    margin-left: 20px;
-    margin-top: 6px;
-    margin-bottom: 10px;
-  }
+  .card-body ul, .card-body ol { margin-left: 20px; margin-top: 6px; margin-bottom: 10px; }
   .card-body li { margin-bottom: 6px; }
-  .card-body .sub-h {
-    font-size: 0.88rem;
-    font-weight: 700;
-    color: var(--text);
-    margin-top: 10px;
-    margin-bottom: 4px;
-  }
-  .card-body table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 10px 0;
-    font-size: 0.88rem;
-  }
+  .card-body .sub-h { font-size: 0.88rem; font-weight: 700; color: var(--text); margin-top: 10px; margin-bottom: 4px; }
+  .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0; border-radius: 8px; }
+  .card-body table { width: 100%; border-collapse: collapse; margin: 0; font-size: 0.88rem; }
   .card-body th {
     background: var(--surface-subtle);
     color: var(--text);
@@ -582,11 +494,7 @@
     border: 1px solid var(--border-strong);
     font-weight: 700;
   }
-  .card-body td {
-    padding: 7px 10px;
-    border: 1px solid var(--border);
-    vertical-align: top;
-  }
+  .card-body td { padding: 7px 10px; border: 1px solid var(--border); vertical-align: top; }
 
   .pyq-box {
     background: var(--pyq-bg);
@@ -599,14 +507,7 @@
     color: var(--text-muted);
   }
   .pyq-box strong { color: var(--text); }
-  .pyq-label {
-    font-size: 0.72rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-    color: var(--text);
-    margin-bottom: 4px;
-  }
+  .pyq-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text); margin-bottom: 4px; }
 
   .scratch-echo {
     background: var(--surface-subtle);
@@ -648,12 +549,7 @@
   .rate-btn.shaky { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
   .rate-btn.blanked { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
 
-  .kbd-hint {
-    text-align: center;
-    margin-top: 14px;
-    font-size: 0.78rem;
-    color: var(--text-muted);
-  }
+  .kbd-hint { text-align: center; margin-top: 14px; font-size: 0.78rem; color: var(--text-muted); }
   kbd {
     background: var(--surface);
     border: 1px solid var(--border-strong);
@@ -670,12 +566,12 @@
     border: 1px solid var(--border);
     border-radius: 18px;
     box-shadow: var(--shadow);
-    padding: 40px 28px;
+    padding: 38px 24px;
     text-align: center;
   }
-  .done-card h2 { font-size: 1.5rem; color: var(--text); margin-bottom: 8px; }
+  .done-card h2 { font-size: 1.45rem; color: var(--text); margin-bottom: 8px; }
   .done-card p { color: var(--text-muted); margin-bottom: 22px; }
-  .done-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+  .done-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
 
   /* Cheat Sheet Read Mode */
   .sheet-subunit-hdr {
@@ -719,7 +615,7 @@
   .status-chip.shaky { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
   .status-chip.blanked { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
 
-  /* Mobile Drawer & Quick Unit Strip (hidden on desktop) */
+  /* Mobile Drawer & Quick Unit Strip */
   .mobile-only { display: none; }
   .drawer-backdrop {
     display: none;
@@ -730,6 +626,7 @@
     backdrop-filter: blur(2px);
   }
   .drawer-backdrop.open { display: block; }
+  .drawer-hdr { display: none; justify-content: space-between; align-items: center; margin-bottom: 12px; }
   .drawer-close {
     display: none;
     border: 1px solid var(--border);
@@ -741,12 +638,6 @@
     font-size: 0.84rem;
     font-weight: 700;
     cursor: pointer;
-  }
-  .drawer-hdr {
-    display: none;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 12px;
   }
   .mobile-unit-strip {
     display: none;
@@ -777,11 +668,7 @@
     align-items: center;
     gap: 5px;
   }
-  .m-unit-pill.active {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: #FFFFFF;
-  }
+  .m-unit-pill.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
   .m-pct-badge {
     font-size: 0.74rem;
     font-weight: 800;
@@ -793,27 +680,13 @@
     white-space: nowrap;
   }
 
-  /* Tables: always wrap smoothly on small screens */
-  .table-wrap {
-    width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    margin: 10px 0;
-    border-radius: 8px;
-  }
-  .table-wrap table { margin: 0; }
-
   @media (max-width: 860px) {
     html, body { overflow-x: hidden; }
     .mobile-only { display: inline-flex; align-items: center; }
     .desktop-only { display: none !important; }
-    .topbar {
-      padding: 8px 12px;
-      gap: 6px;
-      flex-wrap: nowrap;
-    }
+    .topbar { padding: 8px 12px; gap: 6px; flex-wrap: nowrap; }
     .brand { gap: 8px; min-width: 0; }
-    .brand-title { font-size: 0.9rem; white-space: nowrap; }
+    .brand-title { font-size: 0.92rem; white-space: nowrap; }
     .brand-sub { display: none; }
     .topbar-right { gap: 5px; flex-wrap: nowrap; flex-shrink: 0; }
     .mode-btn { padding: 6px 9px; font-size: 0.76rem; }
@@ -839,33 +712,24 @@
     .drawer-close { display: inline-block; }
 
     .main { padding: 14px 14px calc(32px + env(safe-area-inset-bottom, 0px)); }
-    .scope-header { margin-bottom: 14px; }
+    .scope-header { margin-bottom: 12px; }
     .scope-kicker { font-size: 0.7rem; }
     .scope-title { font-size: 1.15rem; }
     .scope-meta { font-size: 0.76rem; }
 
     .deck-bar { margin-bottom: 10px; gap: 8px; }
     .deck-progress-text { font-size: 0.78rem; }
-    .flashcard {
-      padding: 18px 16px;
-      min-height: 310px;
-      border-radius: 15px;
-    }
+    .flashcard { padding: 18px 16px; min-height: 315px; border-radius: 15px; }
     .card-top-meta { margin-bottom: 12px; }
     .card-crumb { font-size: 0.72rem; }
     .p-badge, .requeue-pill, .roi-pill { font-size: 0.71rem; padding: 2px 8px; }
 
-    .front-center { padding: 16px 2px 20px; }
-    .front-title { font-size: 1.22rem; margin-bottom: 10px; }
-    .front-prompt { font-size: 0.92rem; margin-bottom: 16px; }
-    .primary-btn {
-      width: 100%;
-      padding: 13px 18px;
-      font-size: 0.94rem;
-      min-height: 48px;
-    }
+    .front-center { padding: 10px 2px 16px; }
+    .front-question { font-size: 1.12rem; margin-bottom: 10px; }
+    .front-sub { font-size: 0.8rem; margin-bottom: 14px; }
+    .primary-btn { width: 100%; padding: 13px 18px; font-size: 0.94rem; min-height: 48px; }
 
-    .back-title { font-size: 1.08rem; }
+    .back-title { font-size: 1.06rem; }
     .hook-box { padding: 8px 11px; font-size: 0.86rem; }
     .card-body { font-size: 0.9rem; }
     .card-body ul, .card-body ol { margin-left: 17px; }
@@ -873,17 +737,8 @@
     .card-body th, .card-body td { padding: 6px 7px; }
     .pyq-box { padding: 9px 11px; font-size: 0.82rem; }
 
-    .rate-bar {
-      grid-template-columns: repeat(3, 1fr);
-      gap: 7px;
-      margin-top: 18px;
-      padding-top: 14px;
-    }
-    .rate-btn {
-      padding: 10px 4px;
-      min-height: 52px;
-      justify-content: center;
-    }
+    .rate-bar { grid-template-columns: repeat(3, 1fr); gap: 7px; margin-top: 18px; padding-top: 14px; }
+    .rate-btn { padding: 10px 4px; min-height: 52px; justify-content: center; }
     .rate-btn .r-main { font-size: 0.82rem; }
     .rate-btn .r-sub { font-size: 0.68rem; }
     .kbd-hint { display: none; }
@@ -900,13 +755,13 @@
     <button class="icon-btn mobile-only" id="btnMenu" onclick="openDrawer()" aria-label="Open Units &amp; Progress">&#9776;</button>
     <div>
       <div class="brand-title">Auditing</div>
-      <div class="brand-sub">Units 1–5 Pure Must-Do &bull; Adaptive Priority Queue (&#9878;&#65039; &rarr; &#128293; &rarr; &#10052;&#65039;)</div>
+      <div class="brand-sub">DU Exam Drill &bull; Anki Loop (&#9878;&#65039; &rarr; &#128293; &rarr; &#10052;&#65039;)</div>
     </div>
     <span class="m-pct-badge mobile-only" id="mobilePctBadge">0%</span>
   </div>
   <div class="topbar-right">
     <div class="mode-switch" role="tablist">
-      <button class="mode-btn active" id="btnModeFlash" onclick="setMode('flash')">Flashcards</button>
+      <button class="mode-btn active" id="btnModeFlash" onclick="setMode('flash')">Exam Drill</button>
       <button class="mode-btn" id="btnModeSheet" onclick="setMode('sheet')">Sheet</button>
     </div>
     <button class="icon-btn" id="btnTheme" onclick="toggleTheme()" aria-label="Toggle Theme">Dark</button>
@@ -933,9 +788,9 @@
       </div>
       <div class="bar-track"><div class="bar-fill" id="overallBar" style="width:0%"></div></div>
       <div class="overall-stats">
-        <span id="statNailed">0 Nailed</span>
-        <span id="statShaky">0 Shaky</span>
-        <span id="statLeft">0 Left</span>
+        <span id="statNailed">0 Mastered</span>
+        <span id="statShaky">0 Weak</span>
+        <span id="statLeft">0 Due</span>
       </div>
     </div>
 
@@ -946,7 +801,7 @@
     </div>
 
     <button class="nav-all-btn" id="navAllBtn" onclick="selectScope('all', null)">
-      <span>All 5 Units (Smart Mix)</span>
+      <span>All 5 Units (Due Only)</span>
       <span class="unit-count" id="allCount"></span>
     </button>
 
@@ -958,7 +813,7 @@
       <div>
         <div class="scope-kicker" id="scopeKicker">Unit 1</div>
         <div class="scope-title" id="scopeTitle">Introduction to Auditing</div>
-        <div class="scope-meta" id="scopeMeta">Ordered highest-to-lowest priority &bull; Missed cards return automatically</div>
+        <div class="scope-meta" id="scopeMeta">Anki loop: Due cards only &bull; Ordered &#9878;&#65039; &rarr; &#128293; &rarr; &#10052;&#65039;</div>
       </div>
     </div>
 
@@ -1012,8 +867,9 @@ const CARDS = [
   // ===================== UNIT 1 =====================
   {
     id: "u1_1_err_fraud", unit: 1, subunit: "1.1", priority: "exact",
+    examTag: "Hons PYQ • 9 Marks",
+    examQ: "\"The objective of financial audit with regard to detection and prevention of fraud and error has evolved over time.\" Distinguish between errors and frauds and classify their types.",
     title: "Types of Errors (5) & Types of Frauds (3) + Distinction",
-    prompt: "Name the 5 types of Errors, 3 types of Frauds, and 4 Bases of Distinction between Error and Fraud.",
     memoryHook: "Divider = <strong>INTENT</strong>. Errors are unintentional (5); Frauds are intentional (3).",
     bodyHtml: `
       <ul>
@@ -1029,13 +885,14 @@ const CARDS = [
           <tr><td><strong>Impact on Audit Work</strong></td><td>Get financials adjusted</td><td>Reassess management reliability / consider <strong>withdrawing</strong></td></tr>
         </tbody>
       </table>`,
-    pyq: "B.Com (Hons) Q1 OR(a) [9m]: Objective of financial audit regarding fraud & error."
+    pyq: "B.Com (Hons) Q1 OR(a) [9m]: Evolution of objective regarding fraud & error."
   },
   {
     id: "u1_1_watchdog", unit: 1, subunit: "1.1", priority: "tricky",
     roi: "Kingston Cotton Mills (1896)",
+    examTag: "Classic DU Favorite • 9 Marks",
+    examQ: "\"An auditor is a watchdog and not a bloodhound.\" Explain this statement with the landmark judicial decision.",
     title: "\"An Auditor is a Watchdog, Not a Bloodhound\"",
-    prompt: "Give the landmark Case Law + Judge name and 4 Main-Body Headings explaining this statement.",
     memoryHook: "Starts trusting like a <strong>watchdog</strong>, barks loudly on red flags; NOT a detective bloodhound. Case: <strong>Kingston Cotton Mills (1896) — Judge Lopes</strong>.",
     bodyHtml: `
       <ul>
@@ -1044,12 +901,13 @@ const CARDS = [
         <li><strong>Must Bark on Red Flags:</strong> If anything looks suspicious, must dig deeper &amp; report to shareholders.</li>
         <li><strong>Verification, Not Detection:</strong> Primary role is verifying financial statements, not acting as a detective.</li>
       </ul>`,
-    pyq: "Teacher's Ch 1 Review Q & Hons Q1 OR(a) [9m]: Watchdog vs. Bloodhound & fraud/error evolution."
+    pyq: "Teacher's Ch 1 Review Q & Hons Q1 OR(a) [9m]."
   },
   {
     id: "u1_1_obj", unit: 1, subunit: "1.1", priority: "chill",
+    examTag: "B.Com (Prog) Jan 2025 • Q1(a) • 9 Marks",
+    examQ: "\"What are the objectives of audit? Elucidate.\"",
     title: "Meaning & Objectives of Auditing",
-    prompt: "Recall Primary, Secondary (2), and Incidental objectives of auditing + the magic 4-word DU phrase.",
     memoryHook: "<strong>Independent cricket umpire</strong> checking the scorecard to verify a <strong>\"True and Fair View.\"</strong>",
     bodyHtml: `
       <ul>
@@ -1062,8 +920,9 @@ const CARDS = [
   {
     id: "u1_2_principles", unit: 1, subunit: "1.2", priority: "exact",
     roi: "Bonus: SA 200",
+    examTag: "B.Com (Prog) Jan 2025 • Q1(b) • 9 Marks",
+    examQ: "\"What are the core principles of Auditing in India?\"",
     title: "Core / Basic Principles of Auditing in India (8)",
-    prompt: "Recall all 8 Core Principles using the 3 + 5 grouping.",
     memoryHook: "<strong>3 Doctor Rules (Character) + 5-Step Audit Timeline (Day 1 to Last Day)</strong>.",
     bodyHtml: `
       <div class="sub-h">Character / Ethics (3 Doctor Rules):</div>
@@ -1084,8 +943,9 @@ const CARDS = [
   },
   {
     id: "u1_2_limits", unit: 1, subunit: "1.2", priority: "tricky",
+    examTag: "B.Com (Hons) PYQ • Q1(a) • 9 Marks",
+    examQ: "\"Auditors cannot provide absolute assurance that financial statements are free from material misstatements.\" Discuss in the light of inherent limitations of financial audit.",
     title: "Inherent Limitations of Auditing (6)",
-    prompt: "Why can't an auditor give Absolute Assurance? Recall all 6 limitations (3 + 3).",
     memoryHook: "Auditors give <strong>Reasonable Assurance, NOT Absolute Assurance</strong> — <strong>3 Proof Problems + 3 People/Time Problems</strong>.",
     bodyHtml: `
       <div class="sub-h">3 Proof Problems:</div>
@@ -1100,12 +960,13 @@ const CARDS = [
         <li><strong>Reliance on Experts &amp; Management Representations</strong></li>
         <li><strong>Time &amp; Cost Constraints</strong> (post-mortem exercise)</li>
       </ol>`,
-    pyq: "B.Com (Hons) Q1(a) [9m]: \"Auditors cannot provide absolute assurance... inherent limitations.\""
+    pyq: "B.Com (Hons) Q1(a) [9m]: Inherent limitations of financial audit."
   },
   {
     id: "u1_3_stat_priv", unit: 1, subunit: "1.3", priority: "chill",
+    examTag: "B.Com (Prog) Jan 2025 • Q1 OR(a) • 6+3 Marks",
+    examQ: "\"State the difference between private audit and statutory audit. Explain the advantages of statutory audit in respect of those organisations where it is obligatory.\"",
     title: "Statutory Audit vs. Private Audit (+ 4 Advantages)",
-    prompt: "Give 5 Bases of Distinction between Statutory & Private Audit + 4 Advantages of Statutory Audit.",
     memoryHook: "<strong>Mandatory car insurance</strong> (law forces it) vs. <strong>Optional health checkup</strong> (owner chooses it).",
     bodyHtml: `
       <table>
@@ -1120,12 +981,13 @@ const CARDS = [
       </table>
       <div class="sub-h">4 Advantages of Statutory Audit:</div>
       <ul><li><strong>Protects Owners/Shareholders</strong> &bull; <strong>Safeguards Beneficiaries &amp; Public</strong> &bull; <strong>Credibility for Loans &amp; Tax</strong> &bull; <strong>Moral Check &amp; Legal Compliance</strong></li></ul>`,
-    pyq: "B.Com (Prog) Jan 2025 Q1 OR(a) [6+3 = 9m]: Private vs. Statutory + Advantages of Statutory."
+    pyq: "B.Com (Prog) Jan 2025 Q1 OR(a) [6+3 = 9m]."
   },
   {
     id: "u1_3_time", unit: 1, subunit: "1.3", priority: "chill",
+    examTag: "Classic DU Twist • 9 Marks",
+    examQ: "\"Continuous audit is a double-edged weapon.\" Explain and distinguish it from Periodical (Final) and Interim Audit.",
     title: "Time-Based Audits (Continuous, Periodical, Interim)",
-    prompt: "Explain Continuous ('double-edged weapon'), Periodical/Final, and Interim Audit + top Pros/Cons.",
     memoryHook: "<strong>College Exams:</strong> Continuous = All-year quizzes (watch <strong>Tampering of already-audited figures!</strong>) &bull; Periodical = Year-end Final &bull; Interim = Mid-sem (for <strong>Interim Dividend</strong>).",
     bodyHtml: `
       <table>
@@ -1140,8 +1002,9 @@ const CARDS = [
   },
   {
     id: "u1_4_caat", unit: 1, subunit: "1.4", priority: "exact",
+    examTag: "EDP Audit Short Note • 4.5–6 Marks",
+    examQ: "\"Explain the computer-aided techniques that an auditor can use when evaluating accounting software in an EDP environment.\"",
     title: "CAAT — Computer Assisted Audit Techniques (3 Tools)",
-    prompt: "Name and briefly define the 3 exact CAAT tools.",
     memoryHook: "Say <strong>Modified (Simulated) Test Data</strong> — never 'manipulated'!",
     bodyHtml: `
       <ol>
@@ -1149,12 +1012,13 @@ const CARDS = [
         <li><strong>Modified (Simulated) Test Data:</strong> Artificial entries processed alongside <strong>live</strong> client data without staff knowing.</li>
         <li><strong>Audit Software (Generalised / Specialised):</strong> Auditor's software run on client database to auto-check totals, duplicates &amp; anomalies.</li>
       </ol>`,
-    pyq: "Teacher's Ch 3 Review Q & Hons Q1 OR(b) (pair with Auditing Through Computer)."
+    pyq: "Teacher's Ch 3 Review Q & Hons Q1 OR(b)."
   },
   {
     id: "u1_4_around_through", unit: 1, subunit: "1.4", priority: "tricky",
+    examTag: "B.Com (Hons) PYQ • Q1 OR(b) • 2×4.5 Marks",
+    examQ: "\"Write a short note on: (i) Auditing 'around' the computer, and (ii) Auditing 'through' the computer.\" How do they differ?",
     title: "Auditing \"Around\" vs. \"Through\" the Computer",
-    prompt: "Distinguish Auditing 'Around' vs. 'Through' the Computer on 4 bases + state the Golden Rule of EDP audit.",
     memoryHook: "<strong>Vending Machine:</strong> Around = coins in &amp; snacks out (<strong>Black-Box</strong>) &bull; Through = open machine &amp; test software via CAAT (<strong>White-Box</strong>). <em>Golden Rule: Computers do NOT change audit objective/scope!</em>",
     bodyHtml: `
       <table>
@@ -1166,12 +1030,13 @@ const CARDS = [
           <tr><td><strong>Risk / Reliability</strong></td><td>High risk (ignores IT controls)</td><td>High reliability (uses CAAT)</td></tr>
         </tbody>
       </table>`,
-    pyq: "B.Com (Hons) Q1 OR(b) [2×4.5 = 9m]: Short notes on Auditing 'around' & 'through' the computer."
+    pyq: "B.Com (Hons) Q1 OR(b) [2×4.5 = 9m]."
   },
   {
     id: "u1_4_challenges", unit: 1, subunit: "1.4", priority: "chill",
+    examTag: "B.Com (Prog) Jan 2025 • Q1 OR(b) • 5+4 Marks",
+    examQ: "\"What are the challenges of auditing in a computerised environment? Also discuss how can it be mitigated?\"",
     title: "Challenges of Computerised Audit & Mitigations (5 Pairs)",
-    prompt: "Recall all 5 Problem → Matching Fix pairs for auditing in a computerised environment.",
     memoryHook: "Learn <strong>5 Problem &rarr; Fix pairs</strong> together (remember official phrase: <strong>Loss of Visible Audit Trail</strong>!).",
     bodyHtml: `
       <ol>
@@ -1181,27 +1046,29 @@ const CARDS = [
         <li><strong>Concentration of Duties</strong> &rarr; <strong>Segregation of Duties &amp; Source-Code/Change Controls</strong></li>
         <li><strong>Lack of Technical Expertise</strong> &rarr; <strong>IT Training or Hiring IT Specialists</strong></li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q1 OR(b) [5+4 = 9m]: Challenges of computerised audit & how to mitigate."
+    pyq: "B.Com (Prog) Jan 2025 Q1 OR(b) [5+4 = 9m]."
   },
 
   // ===================== UNIT 2 =====================
   {
     id: "u2_1_parts", unit: 2, subunit: "2.1", priority: "exact",
     roi: "Bonus: SA 315",
+    examTag: "Teacher's Review Q • 4–6 Marks",
+    examQ: "\"Internal control is spread over both accounting and non-accounting systems.\" Explain this statement.",
     title: "Internal Control — Meaning & 2 Broad Parts",
-    prompt: "Define Internal Control and name its 2 exact broad parts.",
     memoryHook: "<strong>Entire house security system + house rules</strong> set up by Management (umbrella over Internal Check &amp; Internal Audit).",
     bodyHtml: `
       <ul>
         <li><strong>Accounting Controls:</strong> Directly safeguard assets and ensure reliability/accuracy of financial records.</li>
         <li><strong>Administrative Controls:</strong> Promote operational efficiency and adherence to management policies (non-financial).</li>
       </ul>`,
-    pyq: "Teacher's Ch 4&5 Q: \"Internal control is spread over accounting and non-accounting system.\" & Hons Q2 OR(b)."
+    pyq: "Teacher's Ch 4&5 Review Q & Hons Q2 OR(b)."
   },
   {
     id: "u2_1_limits", unit: 2, subunit: "2.1", priority: "tricky",
+    examTag: "B.Com (Hons) PYQ • Q2 OR(b) • 9 Marks",
+    examQ: "\"Define the term 'internal control system' in the context of SA 315. Highlight the inherent limitations of internal control systems.\"",
     title: "Inherent Limitations of Internal Control (5)",
-    prompt: "Recall the 5 Inherent Limitations of an Internal Control System.",
     memoryHook: "5 cracks in ANY security system — don't forget DU's favorite buzzwords: <strong>Human Error</strong>, <strong>Management Override</strong>, and <strong>Non-Routine Transactions</strong>!",
     bodyHtml: `
       <ol>
@@ -1211,12 +1078,13 @@ const CARDS = [
         <li><strong>Management Override</strong> (bosses bypassing rules they built)</li>
         <li><strong>Unusual / Non-Routine Transactions &amp; Obsolescence</strong></li>
       </ol>`,
-    pyq: "B.Com (Hons) Q2 OR(b) [9m]: Define internal control (SA 315) & highlight inherent limitations."
+    pyq: "B.Com (Hons) Q2 OR(b) [9m]."
   },
   {
     id: "u2_1_obj", unit: 2, subunit: "2.1", priority: "chill",
+    examTag: "Exam-Style Prompt • 4–5 Marks",
+    examQ: "\"Why does management put an Internal Control System in place? State its main objectives.\"",
     title: "Objectives of Internal Control (4)",
-    prompt: "Recall the 4 core objectives of Internal Control.",
     memoryHook: "<strong>\"Safe &rarr; Accurate &rarr; Honest &rarr; Efficient\"</strong>.",
     bodyHtml: `
       <ol>
@@ -1229,8 +1097,9 @@ const CARDS = [
   },
   {
     id: "u2_2_check", unit: 2, subunit: "2.2", priority: "tricky",
+    examTag: "B.Com (Prog) Jan 2025 • Q2(a) • 4 Marks",
+    examQ: "\"State the characteristics of a sound system of Internal Check.\"",
     title: "Characteristics of a Sound System of Internal Check (6)",
-    prompt: "Define Internal Check and recall all 6 Characteristics of a sound system.",
     memoryHook: "<strong>Bank counter / McDonald's assembly line</strong> — <strong>\"Split &rarr; Rotate &rarr; Leave &rarr; Clear Rules &rarr; Machines &rarr; Separate Custody\"</strong>.",
     bodyHtml: `
       <ol>
@@ -1241,12 +1110,13 @@ const CARDS = [
         <li><strong>Use of Mechanical / Electronic Devices:</strong> Cash registers, pre-numbered bills, billing software.</li>
         <li><strong>Separate Custody from Recording &amp; Periodic Review:</strong> Cash/stock custodian must NOT write the ledger.</li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q2(a) [4m]: \"State the characteristics of a sound system of Internal Check.\""
+    pyq: "B.Com (Prog) Jan 2025 Q2(a) [4m]."
   },
   {
     id: "u2_2_diff", unit: 2, subunit: "2.2", priority: "tricky",
+    examTag: "B.Com (Prog) Jan 2025 • Q2(a) • 5 Marks",
+    examQ: "\"Differentiate between internal check and internal control.\"",
     title: "Internal Check vs. Internal Control (5 Bases)",
-    prompt: "Differentiate Internal Check and Internal Control on 5 clear bases.",
     memoryHook: "<strong>One room</strong> (arrangement of staff duties) vs. <strong>The entire house</strong> (umbrella system).",
     bodyHtml: `
       <table>
@@ -1259,17 +1129,18 @@ const CARDS = [
           <tr><td><strong>Coverage</strong></td><td>Daily clerical/accounting transactions</td><td>Entire organisation (financial + non-financial)</td></tr>
         </tbody>
       </table>`,
-    pyq: "B.Com (Prog) Jan 2025 Q2(a) [5m]: \"Differentiate between internal check and internal control.\""
+    pyq: "B.Com (Prog) Jan 2025 Q2(a) [5m]."
   },
   {
     id: "u2_3_sec138", unit: 2, subunit: "2.3", priority: "exact",
     roi: "Sec 138 & Sec 144",
+    examTag: "B.Com (Hons) PYQ • Q2(a) • 4 Marks",
+    examQ: "\"Companies may or may not appoint internal auditors as it is an internal management function.\" Do you agree? Support your answer with legal provisions under The Companies Act, 2013.",
     title: "Internal Audit — Sec 138 Mandatory Applicability",
-    prompt: "Is Internal Audit optional? State the exact 3 company buckets & thresholds under Sec 138 + Statutory Auditor bar.",
     memoryHook: "<strong>Doubling Trick: 25 &rarr; 50 &rarr; 100 &rarr; 200</strong> (Deposits, Capital, Loans, Turnover). Private Co. = just the <strong>top two (100 / 200)</strong>!",
     bodyHtml: `
       <ul>
-        <li><strong>NOT purely optional! Mandatory under Sec 138 for:</strong>
+        <li><strong>Disagree! Mandatory under Sec 138 for:</strong>
           <ol>
             <li><strong>All Listed Companies</strong></li>
             <li><strong>Large Unlisted Public Cos.:</strong> Deposits &ge; <strong>&#8377;25cr</strong> | Paid-up Capital &ge; <strong>&#8377;50cr</strong> | Loans &ge; <strong>&#8377;100cr</strong> | Turnover &ge; <strong>&#8377;200cr</strong></li>
@@ -1278,13 +1149,14 @@ const CARDS = [
         </li>
         <li><strong>Barred under Sec 144:</strong> A company's Statutory Auditor <strong>CANNOT</strong> be its Internal Auditor!</li>
       </ul>`,
-    pyq: "B.Com (Hons) Q2(a) [4m]: \"Companies may or may not appoint internal auditors... Sec 138.\""
+    pyq: "B.Com (Hons) Q2(a) [4m]."
   },
   {
     id: "u2_3_scope", unit: 2, subunit: "2.3", priority: "tricky",
     roi: "Bonus: SA 610",
+    examTag: "B.Com (Prog) Jan 2025 • Q2 OR(b) • 3+6 Marks",
+    examQ: "\"Internal audit has become an important managerial tool.\" Explain the meaning and scope of internal audit.",
     title: "Scope of Internal Audit as a Managerial Tool (5 Areas)",
-    prompt: "Recall all 5 areas in the Scope of Internal Audit.",
     memoryHook: "<strong>\"Controls &rarr; Financials &rarr; Operations (3 Es) &rarr; Compliance &rarr; Risk/Fraud\"</strong> (watch Compliance &amp; Risk!).",
     bodyHtml: `
       <ol>
@@ -1294,12 +1166,13 @@ const CARDS = [
         <li><strong>Compliance with Laws &amp; Management Policies</strong></li>
         <li><strong>Risk Management &amp; Fraud Prevention</strong></li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q2 OR(b) [3+6 = 9m] & Hons Q2(a) [5m]: Meaning & Scope of Internal Audit."
+    pyq: "B.Com (Prog) Jan 2025 Q2 OR(b) [3+6 = 9m] & Hons Q2(a) [5m]."
   },
   {
     id: "u2_3_diff", unit: 2, subunit: "2.3", priority: "chill",
+    examTag: "Teacher's Review Q • 6–9 Marks",
+    examQ: "\"Can a statutory auditor be appointed as an internal auditor of the same company? Distinguish between Internal Audit and Statutory Audit.\"",
     title: "Internal Audit vs. Statutory Audit (+ 3-Way Russian Doll)",
-    prompt: "Give 5 Bases of Distinction between Internal & Statutory Audit + 1-line 3-way summary.",
     memoryHook: "<strong>Russian Doll:</strong> Internal Control (umbrella) &sup; Internal Check (daily auto-check) + Internal Audit (dedicated internal reviewer).",
     bodyHtml: `
       <table>
@@ -1312,13 +1185,14 @@ const CARDS = [
           <tr><td><strong>Compulsion</strong></td><td>Prescribed cos. only (Sec 138)</td><td>ALL companies</td></tr>
         </tbody>
       </table>`,
-    pyq: "Teacher's Ch 4&5 Q: Distinguish Internal Audit & Statutory Audit / Internal Control, Check & Audit."
+    pyq: "Teacher's Ch 4&5 Q: Distinguish Internal Audit & Statutory Audit."
   },
   {
     id: "u2_4_own", unit: 2, subunit: "2.4", priority: "exact",
     roi: "Bonus: SA 230",
+    examTag: "B.Com (Prog) Jan 2025 & Review Q • 3–5 Marks",
+    examQ: "\"What is 'Audit Documentation'? Who is the real owner of audit working papers, and how long must they be retained?\"",
     title: "Audit Documentation — Ownership & Retention Rule",
-    prompt: "Define Audit Documentation (Working Papers), state who owns them, and the exact retention period.",
     memoryHook: "<strong>Doctor's written case file</strong> — legally belongs to the <strong>AUDITOR</strong> (not client!), retained for <strong>7 years</strong>.",
     bodyHtml: `
       <ul>
@@ -1326,12 +1200,13 @@ const CARDS = [
         <li><strong>Ownership:</strong> <strong>Property of the AUDITOR</strong> (NOT the client!). May share extracts at discretion, subject to confidentiality.</li>
         <li><strong>Retention:</strong> Must retain for <strong>7 years</strong> from the date of the Audit Report.</li>
       </ul>`,
-    pyq: "B.Com (Prog) Jan 2025 Q2(b) [3m] & Teacher's Review Q: \"Who is the real owner of audit working papers?\""
+    pyq: "B.Com (Prog) Jan 2025 Q2(b) [3m] & Teacher's Review Q."
   },
   {
     id: "u2_4_files", unit: 2, subunit: "2.4", priority: "tricky",
+    examTag: "B.Com (Prog) Jan 2025 • Q2(b) • 6 Marks",
+    examQ: "\"Discuss the various contents of a Permanent Audit File and a Current Audit File.\"",
     title: "Permanent Audit File vs. Current Audit File (5 Contents Each)",
-    prompt: "Recall 5 contents of Permanent Audit File and 5 contents of Current Audit File.",
     memoryHook: "<strong>\"Lifelong ID Folder\"</strong> (multi-year — don't forget #5: <strong>Past Years' Audited Financials</strong>) vs. <strong>\"This Year's Exam Folder\"</strong> (don't forget #5: <strong>Current Board &amp; GM Minutes</strong>!).",
     bodyHtml: `
       <div class="sub-h">Permanent Audit File (Multi-Year — 5):</div>
@@ -1350,25 +1225,27 @@ const CARDS = [
         <li><strong>Analysis of Current Transactions &amp; Trial Balance</strong></li>
         <li><strong>Audit Queries, Replies &amp; Management Representation Letter</strong></li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q2(b) [6m]: Contents of Permanent Audit File and Current Audit File."
+    pyq: "B.Com (Prog) Jan 2025 Q2(b) [6m]."
   },
   {
     id: "u2_4_notebook", unit: 2, subunit: "2.4", priority: "chill",
+    examTag: "B.Com (Hons) PYQ • Q2(c) • 3 Marks",
+    examQ: "\"Write a short note on Audit Notebook.\"",
     title: "Audit Notebook (Meaning, 5 Contents, Pros & Cons)",
-    prompt: "What is an Audit Notebook? Recall 5 contents + 2 Pros & 1 Con.",
     memoryHook: "<strong>Field diary / pocket register</strong> kept by <strong>audit assistants</strong> for daily queries &amp; mistakes.",
     bodyHtml: `
       <ul>
         <li><strong>5 Contents:</strong> List of Books of Accounts &bull; Names &amp; Duties of Officers &bull; Errors, Missing Vouchers &amp; Queries/Replies &bull; Points for Final Audit Report &bull; Commencement &amp; Completion Dates.</li>
         <li><strong>Pros:</strong> Continuity if staff changes; Court evidence. <strong>Con:</strong> May create fault-finding attitude / friction with client staff.</li>
       </ul>`,
-    pyq: "B.Com (Hons) Q2(c) [3m]: \"Write a short note on Audit Notebook.\""
+    pyq: "B.Com (Hons) Q2(c) [3m]."
   },
   {
     id: "u2_5_sa500", unit: 2, subunit: "2.5", priority: "exact",
     roi: "SA 500 — Audit Evidence",
+    examTag: "B.Com (Hons) PYQ • Q2 OR(a) • 9 Marks",
+    examQ: "\"Auditors rely on multiple techniques to obtain sufficient and appropriate audit evidence that supports their opinion.\" Comment in light of SA 500.",
     title: "Audit Evidence — 2 Golden Words & 7 Techniques (SA 500)",
-    prompt: "State the 2 golden words for Audit Evidence + recall all 7 Techniques (3 + 4) under SA 500.",
     memoryHook: "<strong>Sufficient (Quantity) + Appropriate (Quality = Relevant &amp; Reliable)</strong> &bull; <strong>3 Look &amp; Ask + 4 Check &amp; Redo</strong>.",
     bodyHtml: `
       <div class="sub-h">Look &amp; Ask (3):</div>
@@ -1384,12 +1261,13 @@ const CARDS = [
         <li><strong>Reperformance</strong> (independently redoing a client control/BRS)</li>
         <li><strong>Analytical Procedures</strong> (ratios, trends &amp; abnormal variances)</li>
       </ol>`,
-    pyq: "B.Com (Hons) Q2 OR(a) [9m]: Techniques for collecting audit evidence under SA 500."
+    pyq: "B.Com (Hons) Q2 OR(a) [9m]."
   },
   {
     id: "u2_5_comp_sub", unit: 2, subunit: "2.5", priority: "tricky",
+    examTag: "Prog Jan 2025 Q2 OR(a) & Hons Q2(b) • 4–6 Marks",
+    examQ: "\"Compliance procedures and substantive procedures are both essential for obtaining sufficient and appropriate audit evidence.\" Discuss and explain how they relate.",
     title: "Compliance Procedures vs. Substantive Procedures",
-    prompt: "Define Compliance vs. Substantive Procedures, give examples, and state their Inverse Link.",
     memoryHook: "<strong>Restaurant Kitchen:</strong> Compliance = checking if safety <strong>RULES (Controls)</strong> are followed &bull; Substantive = tasting the food / checking <strong>RUPEE NUMBERS</strong>!",
     bodyHtml: `
       <table>
@@ -1401,12 +1279,13 @@ const CARDS = [
           <tr><td><strong>Inverse Link</strong></td><td>Strong compliance &rarr; <strong>less</strong> substantive testing</td><td>Weak compliance &rarr; <strong>heavy</strong> substantive testing</td></tr>
         </tbody>
       </table>`,
-    pyq: "B.Com (Prog) Jan 2025 Q2 OR(a) [4m] & Hons Q2(b) [6m]: Compliance & Substantive procedures."
+    pyq: "B.Com (Prog) Jan 2025 Q2 OR(a) [4m] & Hons Q2(b) [6m]."
   },
   {
     id: "u2_5_sig", unit: 2, subunit: "2.5", priority: "chill",
+    examTag: "B.Com (Prog) Jan 2025 • Q2 OR(a) • 5 Marks",
+    examQ: "\"Explain the meaning and significance of audit evidence.\"",
     title: "Significance of Audit Evidence (4 Points)",
-    prompt: "Recall 4 reasons why Audit Evidence is significant.",
     memoryHook: "Judge needs evidence, not vibes — don't forget <strong>Reduces Audit Risk</strong>!",
     bodyHtml: `
       <ol>
@@ -1415,14 +1294,15 @@ const CARDS = [
         <li><strong>Legal Defence in Court</strong> (proves reasonable care &amp; skill)</li>
         <li><strong>Objective &amp; Unbiased Verdict</strong> (facts over assumptions)</li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q2 OR(a) [5m]: \"Explain the meaning and significance of audit evidence.\""
+    pyq: "B.Com (Prog) Jan 2025 Q2 OR(a) [5m]."
   },
 
   // ===================== UNIT 3 =====================
   {
     id: "u3_1_vouchers", unit: 3, subunit: "3.1", priority: "exact",
+    examTag: "Short Note • 3–4 Marks",
+    examQ: "\"What is a voucher in auditing? Explain its two main types with examples.\"",
     title: "2 Types of Vouchers",
-    prompt: "Name and define the 2 exact types of Vouchers with examples.",
     memoryHook: "<strong>Original bill</strong> vs. <strong>Backup/Supporting copy</strong>.",
     bodyHtml: `
       <ul>
@@ -1434,8 +1314,9 @@ const CARDS = [
   {
     id: "u3_1_backbone", unit: 3, subunit: "3.1", priority: "tricky",
     roi: "Bonus: Armitage vs. Brewer & Knott",
+    examTag: "B.Com (Prog) Jan 2025 • Q3 OR(a) • 9 Marks",
+    examQ: "\"Vouching is the back-bone of auditing.\" Explain this statement.",
     title: "\"Vouching is the Backbone (Essence) of Auditing\" (5 Headings)",
-    prompt: "Recall 5 Main-Body Headings for why Vouching is the backbone of auditing + the bonus case law.",
     memoryHook: "<strong>Shortcut:</strong> Backbone = <strong>Objectives + 2 Big-Picture Hooks</strong> (<em>Foundation of True &amp; Fair View</em> + <em>Determines Success of Entire Audit</em>). Case: <em>Armitage vs. <strong>Brewer</strong> ('beer brewer') &amp; Knott</em>!",
     bodyHtml: `
       <ol>
@@ -1445,12 +1326,13 @@ const CARDS = [
         <li><strong>Correct Capital vs. Revenue Classification</strong> (stops fake profit inflation)</li>
         <li><strong>Determines Success of Entire Audit</strong> (sloppy vouching ruins the whole audit)</li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q3 OR(a) [9m]: \"Vouching is the back-bone of auditing. Explain.\""
+    pyq: "B.Com (Prog) Jan 2025 Q3 OR(a) [9m]."
   },
   {
     id: "u3_1_proc", unit: 3, subunit: "3.1", priority: "chill",
+    examTag: "Teacher's Review Q • 6–9 Marks",
+    examQ: "\"Define vouching, state its objectives, and outline the key checks an auditor must perform while examining any voucher.\"",
     title: "Vouching Objectives (5) & Procedure (6 Top-to-Bottom Bill Checks)",
-    prompt: "Recall 5 Objectives of Vouching + 6 Top-to-Bottom Bill Checks (don't forget #6!).",
     memoryHook: "Scan a Swiggy receipt top &rarr; bottom, then <strong>STAMP IT CANCELLED</strong> so it can't be claimed twice!",
     bodyHtml: `
       <div class="sub-h">5 Objectives:</div>
@@ -1468,8 +1350,9 @@ const CARDS = [
   },
   {
     id: "u3_2_assets", unit: 3, subunit: "3.2", priority: "tricky",
+    examTag: "Teacher's Review Q • 6–9 Marks",
+    examQ: "\"Verification seeks to ensure the existence, ownership, completeness and correctness of assets on the date of the balance sheet.\" Explain the auditor's objectives in verifying assets.",
     title: "Verification of Assets — 6 Objectives (E-O-P-C-V-D)",
-    prompt: "Recall all 6 Objectives of Verifying Assets (watch: do NOT swap with Valuation duties!).",
     memoryHook: "<strong>E-O-P-C-V-D: Exist &rarr; Own &rarr; Possess &rarr; Charge &rarr; Value &rarr; Disclose</strong>. <em>(Asset trap: companies overstate assets!)</em>",
     bodyHtml: `
       <ol>
@@ -1480,12 +1363,13 @@ const CARDS = [
         <li><strong>Proper Valuation</strong> (per accounting standards)</li>
         <li><strong>Proper Recording &amp; Disclosure</strong> (in Balance Sheet)</li>
       </ol>`,
-    pyq: "Teacher's Ch 6&7 Q: \"Verification seeks to ensure existence, ownership, completeness...\""
+    pyq: "Teacher's Ch 6&7 Q: Verification of assets objectives."
   },
   {
     id: "u3_2_vouch_verif", unit: 3, subunit: "3.2", priority: "tricky",
+    examTag: "B.Com (Hons) PYQ • Q3 OR(a)(i) • 3 Marks",
+    examQ: "\"Distinguish between Vouching and Verification.\"",
     title: "Difference Between Vouching and Verification (5 Bases)",
-    prompt: "Distinguish Vouching and Verification on 5 clear bases.",
     memoryHook: "Don't miss <strong>Evidence (Documentary vs. Physical + Documentary)</strong> &amp; <strong>Scope (Valuation excluded vs. included)</strong>!",
     bodyHtml: `
       <table>
@@ -1498,12 +1382,13 @@ const CARDS = [
           <tr><td><strong>Scope (Valuation)</strong></td><td>Does NOT include valuation</td><td><strong>Includes valuation</strong> &amp; ownership</td></tr>
         </tbody>
       </table>`,
-    pyq: "B.Com (Hons) Q3 OR(a)(i) [3m]: \"Distinguish between Vouching and Verification.\""
+    pyq: "B.Com (Hons) Q3 OR(a)(i) [3m]."
   },
   {
     id: "u3_2_liab", unit: 3, subunit: "3.2", priority: "chill",
+    examTag: "B.Com (Hons) PYQ • Q3(b) • 3–6 Marks",
+    examQ: "\"What are the objectives of verifying liabilities? As an auditor, how would you verify 'Trade Payables'?\"",
     title: "Verification of Liabilities (4) & Trade Payables (4 Steps)",
-    prompt: "Recall 4 Objectives of Verifying Liabilities (+ 3 types) and 4 steps to verify Trade Payables.",
     memoryHook: "<strong>Liability trap:</strong> Companies try to <strong>hide/understate debts</strong> — hunt for unrecorded bills!",
     bodyHtml: `
       <div class="sub-h">4 Liability Objectives:</div>
@@ -1515,13 +1400,14 @@ const CARDS = [
         <li><strong>Year-End Cut-Off Check</strong> (March GRNs vs. invoices)</li>
         <li><strong>Check Subsequent (April) Payments</strong> (catches hidden March bills)</li>
       </ol>`,
-    pyq: "B.Com (Hons) Q3(b) [3m]: \"As an auditor, how would you verify 'Trade Payables'?\""
+    pyq: "B.Com (Hons) Q3(b) [3m]: Verify 'Trade Payables'."
   },
   {
     id: "u3_3_as2", unit: 3, subunit: "3.3", priority: "exact",
     roi: "AS-2 / Ind AS-2 & Kingston Cotton Mills",
+    examTag: "B.Com (Hons) PYQ • Q3 OR(b) • 6 Marks",
+    examQ: "\"Discuss the duties of an auditor with regard to verification and valuation of inventory. Support your answer in the light of legal judgements.\"",
     title: "Inventory Verification & Valuation (5 Checks + AS-2 Rule)",
-    prompt: "State the exact AS-2 / Ind AS-2 Inventory Valuation Rule, landmark case law, and 5 Inventory audit checks.",
     memoryHook: "<strong>Lower of Cost or NRV</strong> (Net Realisable Value — NOT FMV!) + <strong>Kingston Cotton Mills (1896)</strong>.",
     bodyHtml: `
       <ol>
@@ -1531,13 +1417,14 @@ const CARDS = [
         <li><strong>Damaged / Obsolete / Slow-Moving Stock:</strong> Written down properly</li>
         <li><strong>Year-End Cut-Off &amp; Signed Stock Certificate</strong> (<em>Kingston Cotton Mills</em>)</li>
       </ol>`,
-    pyq: "B.Com (Hons) Q3 OR(b) [6m]: Duties of auditor regarding verification of inventory + legal judgements."
+    pyq: "B.Com (Hons) Q3 OR(b) [6m]."
   },
   {
     id: "u3_3_val_duties", unit: 3, subunit: "3.3", priority: "tricky",
     roi: "Kingston Cotton Mills (1896)",
+    examTag: "Prog Jan 2025 Q3(a) & Hons Q3(a) • 9 Marks",
+    examQ: "\"The duty of valuation does not rest with the auditor.\" Distinguish between Verification and Valuation and explain the auditor's duties with respect to Valuation of assets.",
     title: "Verification vs. Valuation & 5 Auditor Duties on Valuation",
-    prompt: "Give 4 Bases for Verification vs. Valuation + 5 Auditor Duties on Valuation (DO NOT swap with E-O-P-C-V-D!).",
     memoryHook: "<strong>Anti-Swap Rule:</strong> <strong>E-O-P-C-V-D = Verification</strong> &bull; <strong>Cost / GAAP / Consistency / Math / Certificate = Valuation!</strong> <em>('Auditor is not a valuer, though intimately concerned with values.')</em>",
     bodyHtml: `
       <table>
@@ -1557,15 +1444,16 @@ const CARDS = [
         <li><strong>Test Arithmetical Accuracy &amp; Red Flags</strong></li>
         <li><strong>Obtain Management Certificate &amp; Proper Disclosure</strong></li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q3(a) [4+5 = 9m] & Hons Q3(a) [9m]: Verification vs. Valuation + Duties on Valuation."
+    pyq: "B.Com (Prog) Jan 2025 Q3(a) [4+5 = 9m] & Hons Q3(a) [9m]."
   },
 
   // ===================== UNIT 4 =====================
   {
     id: "u4_1_qual_disq", unit: 4, subunit: "4.1", priority: "exact",
     roi: "Sec 141(1)–(4)",
+    examTag: "Prog Jan 2025 Q4(a) & Hons Q3 OR(c) • 9 Marks",
+    examQ: "\"Discuss the provisions of the Companies Act, 2013 regarding the qualifications and disqualifications of a company auditor.\" What happens if disqualified after appointment?",
     title: "Qualifications (3) & Disqualifications (9) of Company Auditor",
-    prompt: "State Sec 141 Qualifications (3), Disqualifications (3 Buckets of 3), and what happens on Subsequent Disqualification.",
     memoryHook: "<strong>3 Buckets of 3:</strong> Inside Ties (don't miss <strong>Body Corporate other than LLP!</strong>) + Money Ties + Overload/Crime/Prohibited. Subsequent disqual. = <strong>Casual Vacancy</strong>!",
     bodyHtml: `
       <div class="sub-h">Qualifications (Sec 141(1)-(2) — 3):</div>
@@ -1577,13 +1465,14 @@ const CARDS = [
         <li><em>Overload/Crime/Prohibited:</em> <strong>Full-time job elsewhere / &gt;20 audits</strong> &bull; <strong>Fraud conviction (&lt;10 yrs)</strong> &bull; <strong>Prohibited Services (Sec 144)</strong></li>
         <li><strong>Subsequent Disqualification (Sec 141(4)):</strong> Auto-vacates office &rarr; <strong>Casual Vacancy</strong>.</li>
       </ul>`,
-    pyq: "B.Com (Prog) Jan 2025 Q4(a) [4+5 = 9m] & Hons Q3 OR(c) [6m]: Qualifications & Disqualifications."
+    pyq: "B.Com (Prog) Jan 2025 Q4(a) [4+5 = 9m] & Hons Q3 OR(c) [6m]."
   },
   {
     id: "u4_1_ceiling", unit: 4, subunit: "4.1", priority: "exact",
     roi: "Sec 141(3)(g)",
+    examTag: "B.Com (Prog) Jan 2025 • Q3(b) • 6 Marks",
+    examQ: "\"Explain the provisions of the Companies Act, 2013 relating to ceiling on number of audits.\"",
     title: "Ceiling on Number of Audits (Sec 141(3)(g))",
-    prompt: "State Individual & Firm ceiling limits, 4 Exclusions (O-D-S-P), and the pre-appointment certificate rule.",
     memoryHook: "<strong>20 max / 20 per partner</strong> &bull; Exclusions = <strong>O-D-S-P</strong> (Private Co. = <strong>Paid-up Share Capital &lt; &#8377;100 crore</strong>, NOT revenue &amp; NOT ₹40cr!).",
     bodyHtml: `
       <ul>
@@ -1592,13 +1481,14 @@ const CARDS = [
         <li><strong>4 Exclusions (O-D-S-P):</strong> <strong>OPC</strong> &bull; <strong>Dormant Co.</strong> &bull; <strong>Small Co.</strong> &bull; <strong>Private Co. with Paid-up Share Capital &lt; &#8377;100 crore</strong>.</li>
         <li><strong>Written Certificate:</strong> Must give written compliance certificate before appointment.</li>
       </ul>`,
-    pyq: "B.Com (Prog) Jan 2025 Q3(b) [6m]: Ceiling on number of audits."
+    pyq: "B.Com (Prog) Jan 2025 Q3(b) [6m]."
   },
   {
     id: "u4_2_appt", unit: 4, subunit: "4.2", priority: "exact",
     roi: "Sec 139",
+    examTag: "Prog Jan 2025 Q4 OR(a) & Hons Q3(c) • 6–9 Marks",
+    examQ: "\"Discuss the provisions of Section 139 for appointment of first auditor, subsequent auditor, and casual vacancy in (i) Non-Government companies and (ii) Government companies.\"",
     title: "Appointment of Auditor — Non-Govt vs. Govt Co. (Master 3×2 Grid)",
-    prompt: "Recall First Auditor, Subsequent Auditor, and Casual Vacancy timelines for BOTH Non-Govt and Govt Companies.",
     memoryHook: "<strong>Day Rhythms:</strong> First = <strong>30&rarr;90</strong> vs. <strong>60&rarr;30&rarr;60</strong> &bull; Govt Subsequent = <strong>180d</strong> &bull; Govt Casual = <strong>30–30</strong> &bull; Non-Govt Resignation = <strong>3 mos</strong> &bull; <strong>ADT-1 to ROC in 15d</strong>!",
     bodyHtml: `
       <table>
@@ -1609,13 +1499,14 @@ const CARDS = [
           <tr><td><strong>Casual Vacancy</strong></td><td><em>Other:</em> <strong>BOD (30d)</strong> / <em>Resignation:</em> <strong>BOD rec. + Members GM (3 mos)</strong></td><td><strong>CAG (30d)</strong> &rarr; <strong>BOD (30d)</strong> <em>(till next AGM)</em></td></tr>
         </tbody>
       </table>`,
-    pyq: "B.Com (Prog) Jan 2025 Q4 OR(a) [9m] (Listed Co.) & Hons Q3(c) [6m] (Govt Co.)."
+    pyq: "B.Com (Prog) Jan 2025 Q4 OR(a) [9m] & Hons Q3(c) [6m]."
   },
   {
     id: "u4_2_rot", unit: 4, subunit: "4.2", priority: "exact",
     roi: "Sec 139(2) & (3)",
+    examTag: "B.Com (Prog) Jan 2025 • Q4 OR(a) • Listed Co.",
+    examQ: "\"Explain the Companies Act, 2013 provisions regarding mandatory rotation of auditors in a listed company.\"",
     title: "Compulsory Rotation of Auditors (Sec 139(2))",
-    prompt: "Who does Rotation apply to? State Max Tenure (Individual vs. Firm), Cooling-Off period (+ common partner rule), and Partner Rotation.",
     memoryHook: "<strong>1&times;5 (Ind) / 2&times;5 (Firm) &rarr; 5-Year Cooling-Off</strong> (common partner banned!). Always include this for <strong>Listed Company</strong> appointment Qs!",
     bodyHtml: `
       <ol>
@@ -1624,13 +1515,14 @@ const CARDS = [
         <li><strong>Cooling-Off:</strong> <strong>5 years</strong> ban in same company (bars any firm with a <strong>common partner</strong>).</li>
         <li><strong>Partner Rotation (Sec 139(3)):</strong> Members may resolve to rotate partner/team within same firm.</li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q4 OR(a) [6m] (Listed company subsequent auditor)."
+    pyq: "B.Com (Prog) Jan 2025 Q4 OR(a) [6m]."
   },
   {
     id: "u4_3_rem", unit: 4, subunit: "4.3", priority: "exact",
     roi: "Sec 140(1) & (5)",
+    examTag: "Prog Jan 2025 Q3 OR(b) & Hons Q4(b) • 9 Marks",
+    examQ: "\"Can a properly appointed Company auditor be removed before the expiry of his term? If so, explain the procedure of removal (both by GM and by Tribunal).\"",
     title: "Removal of Auditor Before Expiry (GM & NCLT)",
-    prompt: "Recall Path A (4 steps at GM with exact day counts) and Path B (NCLT Removal ground, order days & ban).",
     memoryHook: "<strong>GM:</strong> BOD &rarr; <strong>CG (ADT-2 in 30d)</strong> &rarr; <strong>Special Res 75% (in 60d)</strong> &rarr; Heard. <strong>NCLT:</strong> Fraud &rarr; <strong>15d order</strong> &rarr; <strong>5-Yr Ban + Sec 447</strong>!",
     bodyHtml: `
       <div class="sub-h">Path A — Removal by Company at GM (Sec 140(1)):</div>
@@ -1647,8 +1539,9 @@ const CARDS = [
   {
     id: "u4_3_res_fee", unit: 4, subunit: "4.3", priority: "exact",
     roi: "Sec 140(2)-(3) & Sec 142",
+    examTag: "Prog Jan 2025 Q3(b) & Hons Q4 OR(a) • 3–6 Marks",
+    examQ: "\"Write explanatory notes on: (i) Resignation of a statutory auditor, and (ii) Remuneration payable to the auditor under the Companies Act, 2013.\"",
     title: "Resignation (Sec 140) & Remuneration (Sec 142)",
-    prompt: "State the 30-day Resignation rule (who to file with + penalty) AND who fixes Remuneration in all 3 cases (+ Included vs. Excluded).",
     memoryHook: "Resignation = <strong>ADT-3 to Company &amp; ROC in 30d</strong> (+ CAG if Govt; &#8377;50k fine). Remuneration = <strong>\"CAG hires Govt auditors, Shareholders in GM pay them!\"</strong>",
     bodyHtml: `
       <div class="sub-h">Resignation (Sec 140(2)-(3)):</div>
@@ -1663,8 +1556,9 @@ const CARDS = [
   {
     id: "u4_4_duties", unit: 4, subunit: "4.4", priority: "exact",
     roi: "Sec 143–146",
+    examTag: "B.Com (Prog) Jan 2025 • Q4(b) • 9 Marks",
+    examQ: "\"What are the duties of a company auditor as per the Companies Act, 2013?\"",
     title: "6 Statutory Duties of a Company Auditor (+ Fraud Threshold)",
-    prompt: "Recall all 6 Statutory Duties (especially the exact Fraud reporting threshold & Sec 144 bar) + 2 Professional Duties.",
     memoryHook: "<strong>\"Enquire &rarr; Report &rarr; Standards &rarr; Fraud (&ge;&#8377;1 Cr &rarr; CG) &rarr; Sign/Attend &rarr; No Side-Gigs\"</strong>.",
     bodyHtml: `
       <ol>
@@ -1676,13 +1570,14 @@ const CARDS = [
         <li><strong>NO Prohibited Services (Sec 144):</strong> No internal audit, bookkeeping, management services.</li>
       </ol>
       <ul><li><em>2 Professional Duties:</em> <strong>Reasonable Care &amp; Skill</strong> &bull; <strong>Confidentiality</strong>.</li></ul>`,
-    pyq: "B.Com (Prog) Jan 2025 Q4(b) [9m]: \"What are the duties of a company auditor as per Companies Act, 2013?\""
+    pyq: "B.Com (Prog) Jan 2025 Q4(b) [9m]."
   },
   {
     id: "u4_4_rights", unit: 4, subunit: "4.4", priority: "chill",
     roi: "Sec 143 & 146",
+    examTag: "Official Unit 4 Syllabus • 6–9 Marks",
+    examQ: "\"What statutory rights (powers) does the Companies Act, 2013 grant to a company auditor so management cannot restrict his work?\"",
     title: "6 Rights (Powers) of a Company Auditor",
-    prompt: "Recall all 6 Rights of a Company Auditor.",
     memoryHook: "<strong>\"Books &rarr; Info &rarr; Branches &rarr; Meetings &rarr; Sign &rarr; Paid\"</strong>.",
     bodyHtml: `
       <ol>
@@ -1698,8 +1593,9 @@ const CARDS = [
   {
     id: "u4_5_crim", unit: 4, subunit: "4.5", priority: "exact",
     roi: "Sec 34, 147(2), 447, 448",
+    examTag: "Prog Jan 2025 Q4 OR(b) & Hons Q4 OR(b) • 9 Marks",
+    examQ: "\"An auditor who knowingly makes a false statement or acts with intent to deceive may be held criminally liable.\" Discuss criminal liabilities under The Companies Act, 2013.",
     title: "Criminal Liability of an Auditor (5 Crimes + Key Penalties)",
-    prompt: "Recall all 5 Criminal Liabilities under Companies Act, 2013 + Sec 147(2) & Sec 447 penalties.",
     memoryHook: "<strong>\"Prospectus Lie (Sec 34) &rarr; Breaking Sec 139–145 (Sec 147(2)) &rarr; False Report (Sec 448) &rarr; Blocking Inspector (217) &rarr; Blocking Liquidation (342)\"</strong>.",
     bodyHtml: `
       <ol>
@@ -1709,13 +1605,14 @@ const CARDS = [
         <li><strong>Failure to Assist Govt Investigation (Sec 217):</strong> Fine + jail.</li>
         <li><strong>Failure to Assist Liquidation / Prosecution (Sec 342)</strong></li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q4 OR(b) [9m] & Hons Q4 OR(b) [9m]: Criminal Liability."
+    pyq: "B.Com (Prog) Jan 2025 Q4 OR(b) [9m] & Hons Q4 OR(b) [9m]."
   },
   {
     id: "u4_5_civil", unit: 4, subunit: "4.5", priority: "tricky",
     roi: "London & General Bank (1895)",
+    examTag: "Prog Jan 2025 Q4 OR(b) & Hons Q4(a) • 9 Marks",
+    examQ: "\"An auditor's civil liability is not confined to the client company; it may also extend to third parties who rely on the financial statements.\" Examine with suitable case laws.",
     title: "Civil Liability of an Auditor (4 Headings + Case Laws)",
-    prompt: "Recall all 4 Civil Liability headings, the Misfeasance High-ROI Case Law, and Old vs. Modern rule for 3rd Parties.",
     memoryHook: "<strong>London &amp; General Bank (1895):</strong> Told directors about bad loans, hid from shareholders &rarr; dividends out of capital &rarr; <strong>Misfeasance!</strong> 3rd Parties: <strong>Privity &rarr; Proximity &amp; Reasonableness</strong>.",
     bodyHtml: `
       <ol>
@@ -1724,15 +1621,16 @@ const CARDS = [
         <li><strong>Misstatement in Prospectus (Sec 35):</strong> Compensate investors (defences: withdrew consent, no knowledge + public notice, reasonable belief).</li>
         <li><strong>Liability to 3rd Parties:</strong> Old (<strong>Privity of Contract</strong>) &rarr; Modern (<strong>Proximity &amp; Reasonableness</strong> — <em>Bonus: Hedley Byrne, Caparo</em>).</li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q4 OR(b) [9m] & Hons Q4(a) [9m]: Civil liability to clients & 3rd parties."
+    pyq: "B.Com (Prog) Jan 2025 Q4 OR(b) [9m] & Hons Q4(a) [9m]."
   },
 
   // ===================== UNIT 5 =====================
   {
     id: "u5_1_elem", unit: 5, subunit: "5.1", priority: "exact",
     roi: "SA 700",
+    examTag: "B.Com (Prog) Jan 2025 • Q5(a) • 9 Marks",
+    examQ: "\"What are the Elements of Auditor's Report as per Auditing Standards?\"",
     title: "Elements of an Auditor's Report (9 Elements)",
-    prompt: "Recall all 9 Elements of an Auditor's Report (2 Top + 5 Middle + 2 Bottom).",
     memoryHook: "Read an official letter <strong>Top (2) &rarr; Middle (5) &rarr; Bottom (2)</strong> — never forget <strong>Signature, Place &amp; Date</strong>!",
     bodyHtml: `
       <ul>
@@ -1740,13 +1638,14 @@ const CARDS = [
         <li><strong>Middle (5):</strong> <strong>Auditor's Opinion</strong> &bull; <strong>Basis for Opinion</strong> &bull; <strong>Going Concern &amp; Key Audit Matters (KAM)</strong> &bull; <strong>Responsibilities of Management</strong> &bull; <strong>Auditor's Responsibilities</strong></li>
         <li><strong>Bottom (2):</strong> <strong>Other Legal &amp; Regulatory Requirements</strong> (Companies Act, CARO) &bull; <strong>Signature, Place &amp; Date</strong></li>
       </ul>`,
-    pyq: "B.Com (Prog) Jan 2025 Q5(a) [9m]: \"What are the Elements of Auditor's Report as per Auditing Standards?\""
+    pyq: "B.Com (Prog) Jan 2025 Q5(a) [9m]."
   },
   {
     id: "u5_1_opinions", unit: 5, subunit: "5.1", priority: "exact",
     roi: "SA 705",
+    examTag: "B.Com (Hons) PYQ • Q5(a) • 3+6 Marks",
+    examQ: "\"What is the difference between a qualified audit report and a disclaimer of opinion?\" Also name all 4 types of audit opinions and when each is issued (e.g., locked inventory vs. wrong depreciation vs. pervasive bad receivables).",
     title: "4 Types of Audit Opinions (Unmodified + 3 Modified)",
-    prompt: "Name all 4 exact Audit Opinions, distinguish Qualified vs. Disclaimer, and explain when each is issued.",
     memoryHook: "<strong>Restaurant Inspector:</strong> Clean = <strong>Unmodified</strong> &bull; Isolated issue = <strong>Qualified ('Except for')</strong> &bull; Wrong everywhere = <strong>Adverse</strong> &bull; Locked kitchen / no proof = <strong>Disclaimer of Opinion</strong>!",
     bodyHtml: `
       <ul>
@@ -1755,13 +1654,14 @@ const CARDS = [
         <li><strong>Adverse ("NOT True &amp; Fair"):</strong> Wrong everywhere — <strong>Material AND Pervasive</strong> misstatement.</li>
         <li><strong>Disclaimer of Opinion ("No Opinion"):</strong> Locked out / unable to get evidence — <strong>Material AND Pervasive</strong> scope limitation.</li>
       </ul>`,
-    pyq: "B.Com (Hons) Q5(a) [3+6 = 9m]: Qualified vs. Disclaimer + 4 mini-case scenarios."
+    pyq: "B.Com (Hons) Q5(a) [3+6 = 9m]."
   },
   {
     id: "u5_2_scope_pow", unit: 5, subunit: "5.2", priority: "exact",
     roi: "Sec 132 — NFRA",
+    examTag: "Prog Jan 2025 Q5 OR(b) & Hons Q5(b) • 9 Marks",
+    examQ: "\"What is NFRA? State its composition, scope (thresholds), and disciplinary powers/penalties under Section 132.\"",
     title: "NFRA — Composition, Scope Thresholds & 3 Powers/Penalties",
-    prompt: "Recall Sec 132 NFRA Composition, 3 Scope Buckets (exact thresholds!), and 3 Powers/Penalties (exact fines & ban).",
     memoryHook: "<strong>The Watchdog's Boss:</strong> Unlisted thresholds = <strong>500 / 500 / 1000</strong> &bull; Fines = <strong>&#8377;1L–5&times; (Ind)</strong> vs. <strong>&#8377;5L–10&times; (Firm)</strong> &bull; Ban = <strong>6m–10 yrs</strong>!",
     bodyHtml: `
       <ul>
@@ -1769,12 +1669,13 @@ const CARDS = [
         <li><strong>Scope (3):</strong> All Listed Cos. &bull; Large Unlisted Public (<strong>NW &ge; &#8377;500cr, Capital &ge; &#8377;500cr, Turnover &ge; &#8377;1,000cr</strong>) &bull; Big Audit Firms (&ge;200 cos. or &ge;20 listed).</li>
         <li><strong>3 Powers / Teeth:</strong> <strong>Civil Court Powers</strong> (summon under oath, inspect books) &bull; <strong>Fines</strong> (Ind: &#8377;1L–5&times; fee; Firm: &#8377;5L–10&times; fee) &bull; <strong>Debarment</strong> (6 months – 10 years).</li>
       </ul>`,
-    pyq: "B.Com (Prog) Jan 2025 Q5 OR(b) [3+6 = 9m] & Hons Q5(b) [9m]: NFRA powers & functions."
+    pyq: "B.Com (Prog) Jan 2025 Q5 OR(b) [3+6 = 9m] & Hons Q5(b) [9m]."
   },
   {
     id: "u5_2_func", unit: 5, subunit: "5.2", priority: "tricky",
+    examTag: "B.Com (Prog) Jan 2025 • Q5 OR(b) • 6 Marks",
+    examQ: "\"NFRA since its inception has played a major role in improving financial reporting quality in India. Explain its key functions clearly.\"",
     title: "4 Core Functions of NFRA",
-    prompt: "Recall the 4 Core Functions of NFRA.",
     memoryHook: "<strong>\"Recommend &rarr; Monitor &rarr; Investigate (blocks ICAI parallel probe!) &rarr; Educate\"</strong>.",
     bodyHtml: `
       <ol>
@@ -1783,12 +1684,13 @@ const CARDS = [
         <li><strong>Investigate Professional Misconduct of Auditors</strong> (<em>suo motu</em> or CG ref — no other body like ICAI can parallel-investigate).</li>
         <li><strong>Educate &amp; Promote Audit Quality</strong> (inspection reports, circulars, training for auditors/CFOs/Audit Committees).</li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q5 OR(b) [6m]: \"Explain its functions clearly.\""
+    pyq: "B.Com (Prog) Jan 2025 Q5 OR(b) [6m]."
   },
   {
     id: "u5_3_triangle", unit: 5, subunit: "5.3", priority: "exact",
+    examTag: "Prog Jan 2025 Q5 OR(a) & Hons Q5 OR(a) • 3–5 Marks",
+    examQ: "\"Write a note on the use of the 'Fraud Triangle' by forensic auditors.\"",
     title: "The Fraud Triangle (P-O-R)",
-    prompt: "Name the 3 exact corners of Donald Cressey's Fraud Triangle + which corner management can directly shut down.",
     memoryHook: "<strong>P-O-R: Pressure &bull; Opportunity &bull; Rationalisation</strong>. <em>Management can directly shut down <strong>Opportunity</strong> via strong internal controls!</em>",
     bodyHtml: `
       <ol>
@@ -1796,12 +1698,13 @@ const CARDS = [
         <li><strong>Opportunity:</strong> Weak internal controls or zero supervision leaving an open door to steal &amp; hide it.</li>
         <li><strong>Rationalisation (Justification):</strong> Mental excuse ("I'm underpaid, I deserve this" / "I'll pay it back").</li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q5 OR(a) & Hons Q5 OR(a) [3m]: Use of Fraud Triangle by Forensic Auditors."
+    pyq: "B.Com (Prog) Jan 2025 Q5 OR(a) & Hons Q5 OR(a) [3m]."
   },
   {
     id: "u5_3_diff_chal", unit: 5, subunit: "5.3", priority: "chill",
+    examTag: "Prog Jan 2025 Q5 OR(a) & Hons Q5 OR(b) • 6–9 Marks",
+    examQ: "\"What is the difference between Forensic Audit and Financial Audit? Discuss the major challenges associated with forensic auditing.\"",
     title: "Forensic vs. Financial Audit (5 Bases) & 5 Challenges",
-    prompt: "Give 5 Bases for Forensic vs. Financial Audit + 4–5 Challenges of Forensic Auditing.",
     memoryHook: "<strong>Watchdog</strong> (True &amp; Fair) vs. <strong>Bloodhound / Detective</strong> (court-admissible evidence). Always drop <strong>Court Admissibility (Chain of Custody)</strong> under Challenges!",
     bodyHtml: `
       <table>
@@ -1821,8 +1724,9 @@ const CARDS = [
   {
     id: "u5_4_loans", unit: 5, subunit: "5.4", priority: "tricky",
     roi: "RBI 90-Day NPA Rule",
+    examTag: "B.Com (Prog) Jan 2025 • Q5(b)(i) • 5 Marks",
+    examQ: "\"Explain the audit procedure in a bank audit with regard to Loans and Advances.\"",
     title: "Bank Audit — Loans & Advances (5 Checks)",
-    prompt: "Walk through Amulya's morning: recall all 5 checks for auditing Loans & Advances (incl. NPA rule).",
     memoryHook: "<strong>Amulya's Morning:</strong> <strong>\"Sanction &rarr; Security &rarr; Limit/DP &rarr; NPA (&gt;90 days) &rarr; Provisioning\"</strong>.",
     bodyHtml: `
       <ol>
@@ -1832,13 +1736,14 @@ const CARDS = [
         <li><strong>&#9878;&#65039; NPA Classification:</strong> Overdue <strong>&gt; 90 days</strong> &rarr; classify as Non-Performing Asset (Sub-standard / Doubtful / Loss).</li>
         <li><strong>Adequacy of Provisioning:</strong> Sufficient bad-debt provision created per RBI norms.</li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q5(b)(i) [5m]: Audit procedure for Loans & Advances in a bank audit."
+    pyq: "B.Com (Prog) Jan 2025 Q5(b)(i) [5m]."
   },
   {
     id: "u5_4_inc", unit: 5, subunit: "5.4", priority: "tricky",
     roi: "RBI Accrual vs. Cash Rule",
+    examTag: "B.Com (Hons) PYQ • Q5 OR(c)(i) • 4.5 Marks",
+    examQ: "\"Explain the audit procedures relating to Interest Income in the context of audit of a banking company.\"",
     title: "Bank Audit — Interest Income (4 Checks)",
-    prompt: "Walk through Amulya's afternoon: recall all 4 checks for Interest Income (+ exact RBI NPA recognition rule!).",
     memoryHook: "<strong>Amulya's Afternoon:</strong> <strong>\"Rate/CBS &rarr; Standard=Accrual / NPA=Cash ONLY &rarr; Reversal &rarr; Analytical Check\"</strong>.",
     bodyHtml: `
       <ol>
@@ -1847,12 +1752,13 @@ const CARDS = [
         <li><strong>Reversal of Unrealised Interest:</strong> Reverse previously booked unpaid interest when a loan turns NPA.</li>
         <li><strong>Analytical / Reasonableness Check:</strong> Compare interest income vs. average loans &amp; last year's yield.</li>
       </ol>`,
-    pyq: "B.Com (Hons) Q5 OR(c)(i) [4.5m]: Audit procedure for Interest Income in a banking company."
+    pyq: "B.Com (Hons) Q5 OR(c)(i) [4.5m]."
   },
   {
     id: "u5_4_exp", unit: 5, subunit: "5.4", priority: "chill",
+    examTag: "Prog Jan 2025 Q5(b)(ii) & Hons Q5 OR(c)(ii) • 4–4.5 Marks",
+    examQ: "\"Explain the audit procedure in a bank audit with regard to Interest Expense.\"",
     title: "Bank Audit — Interest Expense (4 Checks)",
-    prompt: "Walk through Amulya's evening: recall all 4 checks for Interest Expense.",
     memoryHook: "<strong>Amulya's Evening:</strong> <strong>\"Rate Card &rarr; CBS Tricky Cases (Senior Citizens/FDs) &rarr; March 31 Accrual &rarr; Analytical Check\"</strong>.",
     bodyHtml: `
       <ol>
@@ -1861,23 +1767,24 @@ const CARDS = [
         <li><strong>Year-End Accrual &amp; Cut-Off:</strong> Record interest accrued up to March 31 on cumulative/multi-year FDs.</li>
         <li><strong>Analytical / Reasonableness Check:</strong> Compare total interest expense vs. average deposits &amp; last year's cost of funds.</li>
       </ol>`,
-    pyq: "B.Com (Prog) Jan 2025 Q5(b)(ii) [4m] & Hons Q5 OR(c)(ii) [4.5m]: Bank Audit — Interest Expense."
+    pyq: "B.Com (Prog) Jan 2025 Q5(b)(ii) [4m] & Hons Q5 OR(c)(ii) [4.5m]."
   }
 ];
 
-// ===================== STATE & PERSISTENCE =====================
+// ===================== STATE & ANKI ENGINE =====================
 const STORAGE_KEY = "du_auditing_revision_v1";
 const THEME_KEY = "du_auditing_theme_v1";
 
 let ratings = loadRatings(); // { [cardId]: 'nailed' | 'shaky' | 'blanked' }
 let mode = "flash"; // 'flash' | 'sheet'
 let scopeType = "unit"; // 'all' | 'unit' | 'subunit'
-let scopeValue = 1; // unit number or subunit id
-let queue = []; // array of { card, isRequeue }
-let queueIdx = 0;
+let scopeValue = 1;
+let queue = []; // Anki active loop: array of { card, isRequeue }
 let isFlipped = false;
+let hintOpen = false;
 let showScratchpad = false;
 let currentScratch = "";
+let includeMasteredOverride = false;
 
 function loadRatings() {
   try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
@@ -1893,10 +1800,14 @@ function getScopedCards(sType, sVal) {
   return CARDS.filter(c => c.subunit === sVal);
 }
 
-// Smart Priority Ordering:
-// 1. Exact (0) -> Tricky (1) -> Chill (2)
-// 2. Within same priority: Blanked (0) -> Shaky (1) -> Unseen (2) -> Nailed (3)
-function buildSmartQueue(cards) {
+// Anki-Style Priority Queue:
+// By default ONLY loads DUE cards (Blanked + Shaky + Unseen), skipping already-Mastered ('nailed') cards!
+// Sorted: Exact (0) -> Tricky (1) -> Chill (2), and within tier: Blanked (0) -> Shaky (1) -> Unseen (2).
+function buildAnkiQueue(cards, includeMastered = false) {
+  const pool = includeMastered
+    ? [...cards]
+    : cards.filter(c => ratings[c.id] !== "nailed");
+
   const statusRank = id => {
     const r = ratings[id];
     if (r === "blanked") return 0;
@@ -1904,13 +1815,13 @@ function buildSmartQueue(cards) {
     if (!r) return 2;
     return 3;
   };
-  return [...cards]
+  return pool
     .sort((a, b) => {
       const pDiff = PRIORITY_RANK[a.priority] - PRIORITY_RANK[b.priority];
       if (pDiff !== 0) return pDiff;
       return statusRank(a.id) - statusRank(b.id);
     })
-    .map(card => ({ card, isRequeue: false }));
+    .map(card => ({ card, isRequeue: ratings[card.id] === "blanked" || ratings[card.id] === "shaky" }));
 }
 
 function openDrawer() {
@@ -1925,9 +1836,10 @@ function closeDrawer() {
 function selectScope(sType, sVal) {
   scopeType = sType;
   scopeValue = sVal;
-  queue = buildSmartQueue(getScopedCards(scopeType, scopeValue));
-  queueIdx = 0;
+  includeMasteredOverride = false;
+  queue = buildAnkiQueue(getScopedCards(scopeType, scopeValue), false);
   isFlipped = false;
+  hintOpen = false;
   currentScratch = "";
   closeDrawer();
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1938,12 +1850,17 @@ function setMode(newMode) {
   mode = newMode;
   document.getElementById("btnModeFlash").classList.toggle("active", mode === "flash");
   document.getElementById("btnModeSheet").classList.toggle("active", mode === "sheet");
-  if (mode === "flash" && queueIdx >= queue.length) {
-    queue = buildSmartQueue(getScopedCards(scopeType, scopeValue));
-    queueIdx = 0;
+  if (mode === "flash" && queue.length === 0) {
+    queue = buildAnkiQueue(getScopedCards(scopeType, scopeValue), false);
     isFlipped = false;
+    hintOpen = false;
   }
   render();
+}
+
+function toggleHint() {
+  hintOpen = !hintOpen;
+  renderStage();
 }
 
 function flipCard() {
@@ -1958,27 +1875,27 @@ function toggleScratchpad() {
   renderStage();
 }
 
+// True Anki Loop:
+// Current card is popped from front of queue (index 0).
+// - Nailed It -> Graduates out of the loop!
+// - Shaky -> Re-inserted ~4 cards later!
+// - Blanked -> Re-inserted ~2 cards later!
 function rateCurrent(verdict) {
-  const item = queue[queueIdx];
-  if (!item) return;
+  if (!queue.length) return;
+  const item = queue.shift();
   ratings[item.card.id] = verdict;
   saveRatings();
 
-  // Adaptive Spaced Re-Queueing: bring missed/shaky cards back a few cards later!
   if (verdict === "blanked" || verdict === "shaky") {
     const offset = verdict === "blanked"
       ? (item.card.priority === "exact" ? 2 : 3)
       : (item.card.priority === "exact" ? 4 : 5);
-    const insertAt = Math.min(queueIdx + 1 + offset, queue.length);
-    // Avoid immediate duplicate right next to each other if already queued soon
-    const upcoming = queue.slice(queueIdx + 1, insertAt + 1);
-    if (!upcoming.some(x => x.card.id === item.card.id)) {
-      queue.splice(insertAt, 0, { card: item.card, isRequeue: true });
-    }
+    const insertAt = Math.min(offset, queue.length);
+    queue.splice(insertAt, 0, { card: item.card, isRequeue: true });
   }
 
-  queueIdx++;
   isFlipped = false;
+  hintOpen = false;
   currentScratch = "";
   render();
 }
@@ -1989,13 +1906,16 @@ function cycleSheetStatus(cardId) {
   if (next) ratings[cardId] = next;
   else delete ratings[cardId];
   saveRatings();
+  // Keep Anki queue synced with status changes
+  queue = buildAnkiQueue(getScopedCards(scopeType, scopeValue), includeMasteredOverride);
   render();
 }
 
-function restartDeck() {
-  queue = buildSmartQueue(getScopedCards(scopeType, scopeValue));
-  queueIdx = 0;
+function practiceAllAgain() {
+  includeMasteredOverride = true;
+  queue = buildAnkiQueue(getScopedCards(scopeType, scopeValue), true);
   isFlipped = false;
+  hintOpen = false;
   currentScratch = "";
   render();
 }
@@ -2004,7 +1924,12 @@ function resetProgress() {
   if (!confirm("Reset all revision progress across all 5 units?")) return;
   ratings = {};
   saveRatings();
-  restartDeck();
+  includeMasteredOverride = false;
+  queue = buildAnkiQueue(getScopedCards(scopeType, scopeValue), false);
+  isFlipped = false;
+  hintOpen = false;
+  currentScratch = "";
+  render();
 }
 
 function toggleTheme() {
@@ -2030,22 +1955,21 @@ function renderSidebar() {
   const total = CARDS.length;
   const nailed = CARDS.filter(c => ratings[c.id] === "nailed").length;
   const shaky = CARDS.filter(c => ratings[c.id] === "shaky" || ratings[c.id] === "blanked").length;
-  const left = total - nailed;
+  const due = total - nailed;
   const pct = Math.round((nailed / total) * 100);
 
   document.getElementById("overallPct").textContent = pct + "%";
   const mBadge = document.getElementById("mobilePctBadge");
   if (mBadge) mBadge.textContent = pct + "%";
   document.getElementById("overallBar").style.width = pct + "%";
-  document.getElementById("statNailed").textContent = `${nailed} Nailed`;
-  document.getElementById("statShaky").textContent = `${shaky} Review`;
-  document.getElementById("statLeft").textContent = `${left} Left`;
+  document.getElementById("statNailed").textContent = `${nailed} Mastered`;
+  document.getElementById("statShaky").textContent = `${shaky} Weak`;
+  document.getElementById("statLeft").textContent = `${due} Due`;
 
-  // Render mobile quick unit strip
   const mStrip = document.getElementById("mobileUnitStrip");
   if (mStrip) {
     const pills = [
-      `<button class="m-unit-pill ${scopeType === "all" ? "active" : ""}" onclick="selectScope('all', null)">All (${nailed}/${total})</button>`
+      `<button class="m-unit-pill ${scopeType === "all" ? "active" : ""}" onclick="selectScope('all', null)">All (${due} due)</button>`
     ];
     UNITS.forEach(u => {
       const uCards = CARDS.filter(c => c.unit === u.id);
@@ -2062,7 +1986,7 @@ function renderSidebar() {
 
   const allBtn = document.getElementById("navAllBtn");
   allBtn.classList.toggle("active", scopeType === "all");
-  document.getElementById("allCount").textContent = `${nailed}/${total}`;
+  document.getElementById("allCount").textContent = `${due} due`;
 
   const nav = document.getElementById("sidebarNav");
   nav.innerHTML = UNITS.map(u => {
@@ -2079,7 +2003,7 @@ function renderSidebar() {
       return `
         <button class="subunit-btn ${isSubActive ? "active" : ""}" onclick="selectScope('subunit', '${s.id}')">
           <span>${s.title}</span>
-          <span class="dot-status ${dotCls}" title="${sNailed}/${sCards.length} nailed"></span>
+          <span class="dot-status ${dotCls}" title="${sNailed}/${sCards.length} mastered"></span>
         </button>`;
     }).join("");
 
@@ -2101,24 +2025,24 @@ function renderHeader() {
   const kicker = document.getElementById("scopeKicker");
   const title = document.getElementById("scopeTitle");
   const meta = document.getElementById("scopeMeta");
+  const scoped = getScopedCards(scopeType, scopeValue);
+  const dueCount = scoped.filter(c => ratings[c.id] !== "nailed").length;
 
   if (scopeType === "all") {
     kicker.textContent = "Complete Syllabus • Units 1–5";
-    title.textContent = "All 5 Units — Smart Priority Mix";
-    meta.textContent = `${CARDS.length} pure Must-Do cards • Ordered ⚖️ Exact → 🔥 Tricky → ❄️ Chill`;
+    title.textContent = "All 5 Units — Exam Drill";
+    meta.textContent = `${dueCount} due of ${scoped.length} cards • Anki loop (⚖️ → 🔥 → ❄️)`;
   } else if (scopeType === "unit") {
     const u = UNITS.find(x => x.id === scopeValue);
-    const cnt = CARDS.filter(c => c.unit === u.id).length;
     kicker.textContent = u.weight;
     title.textContent = u.title;
-    meta.textContent = `${cnt} cards • Ordered ⚖️ Exact → 🔥 Tricky → ❄️ Chill • Missed cards return automatically`;
+    meta.textContent = `${dueCount} due of ${scoped.length} cards • Anki loop (⚖️ → 🔥 → ❄️)`;
   } else {
     const u = UNITS.find(x => x.subunits.some(s => s.id === scopeValue));
     const s = u.subunits.find(x => x.id === scopeValue);
-    const cnt = CARDS.filter(c => c.subunit === s.id).length;
     kicker.textContent = `${u.title} • ${u.weight}`;
     title.textContent = `Unit ${s.title}`;
-    meta.textContent = `${cnt} cards • Ordered highest-to-lowest priority`;
+    meta.textContent = `${dueCount} due of ${scoped.length} cards • Anki loop`;
   }
 }
 
@@ -2129,59 +2053,79 @@ function renderStage() {
     return;
   }
 
-  // Flashcard Mode
-  if (queueIdx >= queue.length) {
+  // Anki Loop Complete!
+  if (queue.length === 0) {
     const scoped = getScopedCards(scopeType, scopeValue);
-    const nailedCount = scoped.filter(c => ratings[c.id] === "nailed").length;
     const nextUnit = scopeType === "unit" && scopeValue < 5 ? scopeValue + 1 : null;
     root.innerHTML = `
       <div class="done-card">
-        <h2>Session Complete!</h2>
-        <p>You nailed <strong>${nailedCount} of ${scoped.length}</strong> concepts in this section.</p>
+        <h2>All ${scoped.length} Concepts Mastered!</h2>
+        <p>Zero due cards left in this deck. Every concept graduated out of your Anki loop.</p>
         <div class="done-actions">
-          <button class="primary-btn" onclick="restartDeck()">Revise Again</button>
-          ${nextUnit ? `<button class="icon-btn" style="padding:12px 20px;font-size:0.92rem" onclick="selectScope('unit', ${nextUnit})">Go to Unit ${nextUnit} &rarr;</button>` : ""}
-          <button class="icon-btn" style="padding:12px 20px;font-size:0.92rem" onclick="setMode('sheet')">View Cheat Sheet</button>
+          ${nextUnit ? `<button class="primary-btn" onclick="selectScope('unit', ${nextUnit})">Next: Unit ${nextUnit} &rarr;</button>` : `<button class="primary-btn" onclick="selectScope('all', null)">Check All 5 Units</button>`}
+          <button class="icon-btn" style="padding:12px 18px;font-size:0.9rem" onclick="practiceAllAgain()">Practice All Again</button>
+          <button class="icon-btn" style="padding:12px 18px;font-size:0.9rem" onclick="setMode('sheet')">Open Sheet</button>
         </div>
       </div>`;
     return;
   }
 
-  const item = queue[queueIdx];
+  const item = queue[0];
   const c = item.card;
-  const remaining = queue.length - queueIdx;
+  const remaining = queue.length;
   const curRating = ratings[c.id];
   const unitObj = UNITS.find(u => u.id === c.unit);
   const subObj = unitObj.subunits.find(s => s.id === c.subunit);
 
-  const topMeta = `
-    <div class="card-top-meta">
-      <span class="card-crumb">Unit ${subObj.title}</span>
-      <div class="badge-row">
-        ${item.isRequeue ? `<span class="requeue-pill">Back for Recall</span>` : ""}
-        <span class="p-badge ${c.priority}">${PRIORITY_LABEL[c.priority]}</span>
-        ${c.roi && isFlipped ? `<span class="roi-pill">${c.roi}</span>` : ""}
-      </div>
-    </div>`;
-
   let innerHtml = "";
   if (!isFlipped) {
+    // Front: Exam Question WITHOUT spoiling subunit/concept unless Hint is toggled!
+    const frontMeta = `
+      <div class="card-top-meta">
+        <span class="card-crumb">DU Exam Question</span>
+        <div class="badge-row">
+          ${item.isRequeue ? `<span class="requeue-pill">Back for Recall</span>` : ""}
+          <span class="p-badge ${c.priority}">${PRIORITY_LABEL[c.priority]}</span>
+        </div>
+      </div>`;
+
     innerHtml = `
       <div>
-        ${topMeta}
+        ${frontMeta}
         <div class="front-center">
-          <div class="front-title">${c.title}</div>
-          <div class="front-prompt">${c.prompt}</div>
-          ${showScratchpad ? `<textarea id="scratchInput" class="scratchpad" placeholder="Optional: jot rough shorthand bullets before flipping...">${escapeHtml(currentScratch)}</textarea>` : ""}
+          <div class="exam-tag">${c.examTag}</div>
+          <div class="front-question">${c.examQ}</div>
+          <div class="front-sub">Spot the concept &amp; recall your Main-Body Headings</div>
+          <div class="hint-wrap">
+            <button class="hint-btn" onclick="toggleHint()">${hintOpen ? "Hide Hint" : "&#128161; Hint: Which Concept &amp; Subunit?"}</button>
+            ${hintOpen ? `
+              <div class="hint-box">
+                <div class="hint-kicker">Unit ${subObj.title}</div>
+                <strong>${c.title}</strong>${c.roi ? ` &nbsp;<span class="roi-pill">${c.roi}</span>` : ""}
+              </div>` : ""}
+          </div>
+          ${showScratchpad ? `<textarea id="scratchInput" class="scratchpad" placeholder="Optional: jot rough shorthand headings before flipping...">${escapeHtml(currentScratch)}</textarea>` : ""}
         </div>
       </div>
       <div class="flip-cta">
         <button class="primary-btn" onclick="flipCard()">Show Answer</button>
       </div>`;
   } else {
+    // Back: Reveals exact Subunit, Concept Title, Memory Hook, Headings/Table, PYQ & Anki buttons
+    const backMeta = `
+      <div class="card-top-meta">
+        <span class="card-crumb">Unit ${subObj.title}</span>
+        <div class="badge-row">
+          ${item.isRequeue ? `<span class="requeue-pill">Back for Recall</span>` : ""}
+          <span class="p-badge ${c.priority}">${PRIORITY_LABEL[c.priority]}</span>
+          ${c.roi ? `<span class="roi-pill">${c.roi}</span>` : ""}
+        </div>
+      </div>`;
+
     innerHtml = `
       <div class="back-content">
-        ${topMeta}
+        ${backMeta}
+        <div class="back-exam-q">${c.examQ}</div>
         <div class="back-title">${c.title}</div>
         ${currentScratch.trim() ? `<div class="scratch-echo"><strong>Your Recall:</strong>\n${escapeHtml(currentScratch.trim())}</div>` : ""}
         <div class="hook-box">${c.memoryHook}</div>
@@ -2193,15 +2137,15 @@ function renderStage() {
         <div class="rate-bar">
           <button class="rate-btn nailed" onclick="rateCurrent('nailed')">
             <span class="r-main">Nailed It</span>
-            <span class="r-sub">Mark revised</span>
+            <span class="r-sub">Graduate (done)</span>
           </button>
           <button class="rate-btn shaky" onclick="rateCurrent('shaky')">
             <span class="r-main">Shaky</span>
-            <span class="r-sub">Back in ~4</span>
+            <span class="r-sub">Again in ~4</span>
           </button>
           <button class="rate-btn blanked" onclick="rateCurrent('blanked')">
             <span class="r-main">Blanked</span>
-            <span class="r-sub">Back in ~2</span>
+            <span class="r-sub">Again in ~2</span>
           </button>
         </div>
       </div>`;
@@ -2209,22 +2153,21 @@ function renderStage() {
 
   root.innerHTML = `
     <div class="deck-bar">
-      <div class="deck-progress-text">Card <strong>${queueIdx + 1}</strong> of <strong>${queue.length}</strong> (${remaining} left in queue)${curRating ? ` &bull; Last: <strong>${curRating}</strong>` : ""}</div>
+      <div class="deck-progress-text"><strong>${remaining}</strong> card${remaining === 1 ? "" : "s"} left in loop${curRating ? ` &bull; Last: <strong>${curRating}</strong>` : ""}</div>
       <div class="deck-controls">
         <label class="toggle-pill">
           <input type="checkbox" ${showScratchpad ? "checked" : ""} onchange="toggleScratchpad()">
           Scratchpad
         </label>
-        <button class="icon-btn" onclick="restartDeck()" style="padding:5px 11px;font-size:0.78rem">Re-sort Queue</button>
+        <button class="icon-btn" onclick="practiceAllAgain()" style="padding:5px 11px;font-size:0.78rem" title="Include already-mastered cards">All Cards</button>
       </div>
     </div>
     <div class="flashcard">${innerHtml}</div>
-    <div class="kbd-hint">Shortcuts: <kbd>Space</kbd> Flip &nbsp;&bull;&nbsp; <kbd>1</kbd> Nailed &nbsp;<kbd>2</kbd> Shaky &nbsp;<kbd>3</kbd> Blanked</div>`;
+    <div class="kbd-hint">Shortcuts: <kbd>H</kbd> Hint &nbsp;&bull;&nbsp; <kbd>Space</kbd> Flip &nbsp;&bull;&nbsp; <kbd>1</kbd> Nailed &nbsp;<kbd>2</kbd> Shaky &nbsp;<kbd>3</kbd> Blanked</div>`;
 }
 
 function renderCheatSheet(root) {
   const scoped = getScopedCards(scopeType, scopeValue);
-  // Group by subunit in natural syllabus order, sorted inside each subunit by priority
   const bySub = new Map();
   scoped.forEach(c => {
     if (!bySub.has(c.subunit)) bySub.set(c.subunit, []);
@@ -2239,7 +2182,7 @@ function renderCheatSheet(root) {
     html += `<div class="sheet-subunit-hdr">Unit ${s.title}</div>`;
     cards.forEach(c => {
       const st = ratings[c.id] || "";
-      const stText = st === "nailed" ? "Nailed" : st === "shaky" ? "Shaky" : st === "blanked" ? "Blanked" : "Unseen";
+      const stText = st === "nailed" ? "Mastered" : st === "shaky" ? "Shaky" : st === "blanked" ? "Blanked" : "Due";
       html += `
         <div class="sheet-card">
           <div class="sheet-card-top">
@@ -2247,8 +2190,9 @@ function renderCheatSheet(root) {
               <span class="p-badge ${c.priority}">${PRIORITY_LABEL[c.priority]}</span>
               ${c.roi ? `<span class="roi-pill">${c.roi}</span>` : ""}
             </div>
-            <button class="status-chip ${st}" onclick="cycleSheetStatus('${c.id}')" title="Click to toggle revision status">${stText}</button>
+            <button class="status-chip ${st}" onclick="cycleSheetStatus('${c.id}')" title="Click to toggle status">${stText}</button>
           </div>
+          <div class="back-exam-q">${c.examQ}</div>
           <div class="back-title">${c.title}</div>
           <div class="hook-box">${c.memoryHook}</div>
           <div class="card-body">${wrapTables(c.bodyHtml)}</div>
@@ -2274,8 +2218,9 @@ document.addEventListener("keydown", e => {
     if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); flipCard(); }
     return;
   }
-  if (e.code === "Space") {
-    if (!isFlipped && queueIdx < queue.length) { e.preventDefault(); flipCard(); }
+  if (!isFlipped && queue.length > 0) {
+    if (e.code === "Space") { e.preventDefault(); flipCard(); }
+    else if (e.key === "h" || e.key === "H") { e.preventDefault(); toggleHint(); }
   } else if (isFlipped) {
     if (e.key === "1") rateCurrent("nailed");
     else if (e.key === "2") rateCurrent("shaky");
